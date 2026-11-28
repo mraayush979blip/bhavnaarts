@@ -12,6 +12,16 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 )
 
+// After a new deploy, an open/stale page may ask for JS chunks that no longer exist. Reload once to get the new build.
+window.addEventListener('vite:preloadError', (e) => {
+  try {
+    if (sessionStorage.getItem('bhavna_chunk_reload')) return;
+    sessionStorage.setItem('bhavna_chunk_reload', '1');
+  } catch { /* ignore */ }
+  e.preventDefault();
+  window.location.reload();
+});
+
 // Make sure no stale service worker / cache from older builds is kept.
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.getRegistrations().then((regs) => regs.forEach((r) => r.unregister()));

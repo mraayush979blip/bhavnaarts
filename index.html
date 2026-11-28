@@ -56,6 +56,36 @@
 
 <body>
   <div id="root"></div>
+  <script>
+    // Boot guard (runs before the app). Self-heals phones stuck on a blank page from stale caches,
+    // so visitors never need a "hard refresh". Each recovery reload happens at most once per tab session.
+    (function () {
+      var KEY = 'bhavna_boot_recovered';
+      function once() { try { if (sessionStorage.getItem(KEY)) return false; sessionStorage.setItem(KEY, '1'); } catch (e) {} return true; }
+      function freshReload() { var u = new URL(location.href); u.searchParams.set('v', Date.now()); location.replace(u.toString()); }
+      try {
+        // Drop any service worker / CacheStorage left by older builds on this domain.
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations().then(function (regs) {
+            if (!regs.length) return;
+            Promise.all(regs.map(function (r) { return r.unregister(); })).then(function () { if (once()) freshReload(); });
+          });
+        }
+        if (window.caches && caches.keys) caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); });
+        // Watchdog: if nothing visible has rendered after 10s, reload once, bypassing caches.
+        setTimeout(function () {
+          var root = document.getElementById('root');
+          var blank = !root || !root.firstChild || (root.innerText.trim().length < 10 && !root.querySelector('video,img'));
+          if (blank && once()) freshReload();
+        }, 10000);
+        // Clean the cache-busting ?v= param from the address bar once we are up.
+        if (/[?&]v=\d+/.test(location.search)) {
+          var clean = new URL(location.href); clean.searchParams.delete('v');
+          history.replaceState(null, '', clean.pathname + clean.search + clean.hash);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <noscript>
     <h1>Bhavna Arts - Mehndi Artist in Ujjain</h1>
     <p>Bridal, Arabic and party mehndi with fresh organic henna. Home visits across Ujjain.</p>
