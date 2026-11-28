@@ -18,6 +18,17 @@ export function whenSplashDone(cb: () => void): () => void {
     doneListeners.add(cb);
     return () => doneListeners.delete(cb);
 }
+/**
+ * The splash plays only when a visitor lands on the home page, and only once per browser session.
+ * Deep links (e.g. /gallery) and refreshes open straight away.
+ */
+const SEEN_KEY = 'bhavna_splash_seen';
+export function shouldShowSplash(): boolean {
+    if (window.location.pathname !== '/') return false;
+    try { return sessionStorage.getItem(SEEN_KEY) !== '1'; } catch { return true; }
+}
+export let splashShown = false;
+export function skipSplash() { markSplashDone(); }
 function markSplashDone() {
     if (splashDone) return;
     splashDone = true;
@@ -31,6 +42,8 @@ export default function SplashScreen({ onDone }: { onDone: () => void }) {
     const [revealed, setRevealed] = useState(false);
 
     useEffect(() => {
+        splashShown = true;
+        try { sessionStorage.setItem(SEEN_KEY, '1'); } catch { /* private mode: splash just shows again next time */ }
         const video = videoRef.current;
         let endCap: ReturnType<typeof setTimeout> | undefined;
         const finish = () => {

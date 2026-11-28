@@ -17,7 +17,7 @@ const NotFound = lazy(() => import('./pages/NotFound'));
 
 const ProtectedRoute = lazy(() => import('./components/ProtectedRoute'));
 const AdminLayout = lazy(() => import('./components/AdminLayout'));
-import SplashScreen from './components/SplashScreen';
+import SplashScreen, { shouldShowSplash, skipSplash } from './components/SplashScreen';
 const Login = lazy(() => import('./pages/admin/Login'));
 const Dashboard = lazy(() => import('./pages/admin/Dashboard'));
 const Enquiries = lazy(() => import('./pages/admin/Enquiries'));
@@ -87,8 +87,10 @@ function AppRoutes() {
 }
 
 function App() {
-  const [showSplash, setShowSplash] = useState(true);
+  const [showSplash, setShowSplash] = useState(shouldShowSplash);
   const hideSplash = useCallback(() => setShowSplash(false), []);
+  // No splash this time: release anything waiting on it (hero slideshow) right away.
+  useEffect(() => { if (!showSplash) skipSplash(); }, [showSplash]);
 
   // 4K & Ultrawide Auto-Scaler
   // Only kicks in on massive monitors (>1920px) so the site doesn't look tiny.

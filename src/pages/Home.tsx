@@ -58,7 +58,7 @@ function AnimatedCounter({ end, suffix = '', delayOnLoad = false }: { end: numbe
         // Add 800ms base delay + whatever is left of the splash screen
         let finalDelay = 50; // default standard delay
         
-        if (delayOnLoad) {
+        if (delayOnLoad && splashShown) {
             const timeSinceStart = Date.now() - APP_START_TIME;
             const splashDuration = SPLASH_MAX_MS;
             const remainingSplashTime = Math.max(0, splashDuration - timeSinceStart);
@@ -80,7 +80,7 @@ function AnimatedCounter({ end, suffix = '', delayOnLoad = false }: { end: numbe
 
 import { SITE_URL } from '../lib/site';
 import { useSEO } from '../hooks/useSEO';
-import { SPLASH_MAX_MS, whenSplashDone } from '../components/SplashScreen';
+import { SPLASH_MAX_MS, splashShown, whenSplashDone } from '../components/SplashScreen';
 
 const HERO_SLIDES = 5;
 
@@ -95,7 +95,7 @@ const STYLES = [
     { cat: 'feet', title: 'Feet Mehndi', imgs: ['g24', 'g25'],
       text: 'Matching feet and leg designs that complete the bridal look.' },
 ];
-const panelSrcSet = (id: string) => `${gallerySrc(id, 'sm')} 640w, ${gallerySrc(id, 'lg')} 1400w`;
+const panelSrcSet = (id: string) => `${gallerySrc(id, 'sm')} 560w, ${gallerySrc(id, 'lg')} 1400w`;
 
 export default function Home() {
     // Hold the heavy hero video until the splash is gone so the splash animation stays smooth.
@@ -207,7 +207,7 @@ export default function Home() {
                             onClick={() => setActiveStyle(idx)}
                         >
                             <img className="showcase-img showcase-img-primary" src={gallerySrc(st.imgs[0])} srcSet={panelSrcSet(st.imgs[0])} sizes="(max-width: 760px) 100vw, 50vw" alt={st.title} loading="lazy" />
-                            <img className="showcase-img showcase-img-hover" src={gallerySrc(st.imgs[1])} srcSet={panelSrcSet(st.imgs[1])} sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                            <img className="showcase-img showcase-img-hover" src={gallerySrc(st.imgs[1])} alt="" loading="lazy" />
                             <div className="showcase-shade" />
                             <span className="showcase-num">0{idx + 1}</span>
                             <span className="showcase-vertical-title">{st.title}</span>

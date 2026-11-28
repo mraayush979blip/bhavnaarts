@@ -28,14 +28,18 @@ function Tile({ item, index, feature, onOpen }: { item: GalleryItem; index: numb
         >
             <button type="button" className="gal-tile-btn" onClick={onOpen} aria-label={`Open ${catLabel(item.cat)} photo`}>
                 <span className="gal-tile-frame">
+                    {/* Blurred preview paints instantly; the real photo fades in over it */}
+                    <span className="gal-tile-blur" style={{ backgroundImage: `url(${item.blur})` }} aria-hidden="true" />
                     <img
                         src={gallerySrc(item.id, 'sm')}
-                        srcSet={`${gallerySrc(item.id, 'sm')} 640w, ${gallerySrc(item.id, 'lg')} 1400w`}
-                        sizes={feature ? '(max-width: 760px) 100vw, 50vw' : '(max-width: 760px) 50vw, 25vw'}
+                        // Only the big feature tile may need the large file; normal tiles stay on the small one.
+                        srcSet={feature ? `${gallerySrc(item.id, 'sm')} 560w, ${gallerySrc(item.id, 'lg')} 1400w` : undefined}
+                        sizes={feature ? '(max-width: 760px) 100vw, 50vw' : undefined}
                         alt={catLabel(item.cat)}
                         width={item.w}
                         height={item.h}
-                        loading="lazy"
+                        loading={index < 8 ? 'eager' : 'lazy'}
+                        fetchPriority={index < 4 ? 'high' : 'auto'}
                         decoding="async"
                         className={loaded ? 'is-loaded' : ''}
                         onLoad={() => setLoaded(true)}
