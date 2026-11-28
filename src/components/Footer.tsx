@@ -17,9 +17,9 @@ export default function Footer() {
 
                     {/* Logo Column */}
                     <div className="footer-logo-col">
-                        <img src="/dharaa-logo.webp" alt="Dharaa" className="footer-logo-img" />
+                        <img src="/bhavna-logo.webp" alt="Bhavna Arts" className="footer-logo-img" />
                         <p style={{ color: 'var(--text-light)', fontSize: '14px', lineHeight: '1.7', margin: 0 }}>
-                            Rooted in agriculture. Driven by innovation. Connected to farmers.
+                            Bridal & party mehndi artist in Ujjain. Organic henna, dark colour, designs made with love.
                         </p>
                     </div>
 
@@ -27,19 +27,19 @@ export default function Footer() {
                     <div className="footer-col">
                         <h4 className="footer-col-heading">Quick Links</h4>
                         <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "12px" }}>
-                            <li><Link to="/products" style={{ color: 'var(--text-dark)', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>Products</Link></li>
+                            <li><Link to="/gallery" style={{ color: 'var(--text-dark)', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>Gallery</Link></li>
                             <li><Link to="/about-us" style={{ color: 'var(--text-dark)', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>About Us</Link></li>
                             <li><Link to="/contact-us" style={{ color: 'var(--text-dark)', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>Contact Us</Link></li>
-                            <li><Link to="/general-enquiry" style={{ color: 'var(--text-dark)', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>Enquire Now</Link></li>
+                            <li><Link to="/general-enquiry" style={{ color: 'var(--text-dark)', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>Book Now</Link></li>
                         </ul>
                     </div>
 
                     {/* Our Office */}
                     <div className="footer-col footer-offices-col">
-                        <h4 className="footer-col-heading">Our Office</h4>
+                        <h4 className="footer-col-heading">Our Studio</h4>
                         {contact.address && (
 <div style={{ marginBottom: '22px' }}>
-                            <div style={{ color: 'var(--text-dark)', fontSize: '14px', fontWeight: '600', marginBottom: '8px' }}>Registered Office</div>
+                            <div style={{ color: 'var(--text-dark)', fontSize: '14px', fontWeight: '600', marginBottom: '8px' }}>Studio</div>
                             <div style={{ color: '#4a4a4a', fontSize: '13px', lineHeight: '1.8', fontWeight: '500', whiteSpace: 'pre-line' }}>
                                 {contact.address}
                             </div>
@@ -59,10 +59,6 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <div className="footer-company">
-                    <span>A brand of</span>
-                    <img src="/company-logo.webp" alt="AgriVerse LLP" loading="lazy" />
-                </div>
             </div>
 
             {/* Scroll to top */}

@@ -1,20 +1,20 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 
-// Replace the images in /public/images/why/ (1.jpg ... 6.jpg) with real photos (keep the same file names or update below).
+// Demo photos in /public/images/mehndi/ (see CREDITS.txt). Replace with Bhavna Arts' own work before launch.
 const items = [
-  { title: 'Saves Water', img: '/images/why/hq-1.jpg',
-    text: 'Our film seals the soil surface so moisture stays where the roots are. Less evaporation means fewer irrigation cycles through the season.' },
-  { title: 'Controls Weeds', img: '/images/why/hq-2.jpg',
-    text: 'Weeds need sunlight. Our opaque film blocks it at the soil surface, so weeds are suppressed without constant weeding or herbicides.' },
-  { title: 'Soil Temperature', img: '/images/why/hq-3.jpg',
-    text: 'The film moderates root-zone temperature, protecting young plants from stress and supporting faster, even growth.' },
-  { title: 'Higher Yield', img: '/images/why/hq-4.jpg',
-    text: 'Steady moisture, healthier roots and fewer weeds add up to stronger plants and cleaner, higher quality produce.' },
-  { title: 'Fertiliser Savings', img: '/images/why/hq-5.jpg',
-    text: 'The film reduces leaching and run-off, so the fertiliser you apply stays available to the crop instead of washing away.' },
-  { title: 'Durable & UV Stable', img: '/images/why/hq-6.jpg',
-    text: 'Manufactured in-house with controlled thickness and UV stabilisation, our film lasts a full crop cycle without tearing or fading.' },
+  { title: 'Organic Henna Paste', img: '/images/mehndi/why-application.webp',
+    text: 'We prepare fresh henna paste at home from natural henna powder, essential oils and lemon-sugar. No chemicals, no black henna, safe for sensitive skin.' },
+  { title: 'Dark, Long-lasting Colour', img: '/images/mehndi/why-bridal-hands.webp',
+    text: 'Fresh paste and the right aftercare give a rich maroon stain that deepens over two days and stays beautiful through all your functions.' },
+  { title: 'Custom Bridal Designs', img: '/images/mehndi/why-bridal-detail.webp',
+    text: 'Your names, your love story, dulha-dulhan figures, doli or a theme of your choice. Every bridal design is planned with you before the big day.' },
+  { title: 'Fine, Neat Detailing', img: '/images/mehndi/why-art-detail.webp',
+    text: 'Clean lines, fine jaali and balanced patterns that look stunning up close and in your wedding photos.' },
+  { title: 'Home Visits in Ujjain', img: '/images/mehndi/why-artist-at-work.webp',
+    text: 'We come to your home or venue anywhere in Ujjain, with a team for large families and wedding guests.' },
+  { title: 'Every Style & Budget', img: '/images/mehndi/why-arabic-back.webp',
+    text: 'From a quick Arabic trail to full bridal mehndi, there is a design for every occasion: shaadi, sagai, Karwa Chauth, Teej, Eid and Diwali.' },
 ];
 
 export default function WhyUs() {
@@ -54,7 +54,7 @@ export default function WhyUs() {
       <div className="why2-inner">
         {/* On mobile the heading is pinned together with the photo */}
         <div className="why2-stick" ref={mediaRef}>
-          <h2 className="why2-heading why2-heading-m">Why our mulching sheet</h2>
+          <h2 className="why2-heading why2-heading-m">Why Bhavna Arts</h2>
           <div className="why2-media">
             {items.map((it, i) => (
               <img key={it.img} src={it.img} alt={it.title} loading="lazy" className={i === active ? 'is-on' : ''} />
@@ -63,7 +63,7 @@ export default function WhyUs() {
         </div>
 
         <div className="why2-text">
-          <h2 className="why2-heading why2-heading-d">Why our mulching sheet</h2>
+          <h2 className="why2-heading why2-heading-d">Why Bhavna Arts</h2>
           {items.map((it, i) => (
             <div key={it.title} ref={el => { itemRefs.current[i] = el; }} className={`why2-item ${i === active ? 'is-active' : ''}`}
               onMouseEnter={() => setActive(i)} onClick={() => setActive(i)}>
@@ -72,7 +72,7 @@ export default function WhyUs() {
               <div className="why2-body"><div className="why2-body-in"><p>{it.text}</p></div></div>
             </div>
           ))}
-          <Link to="/general-enquiry" className="why2-cta">Get a quote <span>➔</span></Link>
+          <Link to="/general-enquiry" className="why2-cta">Book your date <span>➔</span></Link>
         </div>
       </div>
     </section>

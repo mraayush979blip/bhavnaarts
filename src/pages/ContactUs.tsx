@@ -12,8 +12,8 @@ import { useSEO } from '../hooks/useSEO';
 export default function ContactUs() {
     const contact = useSiteContact();
     useSEO({
-        title: "Contact AgriVerse LLP | Mulching Sheet Enquiries | Dharaa",
-        description: "Contact AgriVerse LLP for Dharaa mulching sheets: farm orders, bulk and dealer enquiries, quotes and product guidance.",
+        title: "Contact Bhavna Arts | Book Mehndi in Ujjain",
+        description: "Contact Bhavna Arts to book bridal, Arabic or party mehndi in Ujjain. Home visits and group bookings.",
         url: `${SITE_URL}/contact-us`
     });
     const [name, setName] = useState('');
@@ -104,15 +104,15 @@ export default function ContactUs() {
             <div className="contact-flex-row" style={{ display: 'flex', flexWrap: 'wrap', gap: '50px' }}>
                 {/* Left Column - Contact Info */}
                 <div className="contact-info-col" style={{ flex: '1 1 40%', minWidth: '300px' }}>
-                    <h1 style={{ fontSize: '36px', color: '#0f7a43', marginBottom: '20px', fontWeight: '600' }}>
-                        Reach Out to AgriVerse
+                    <h1 style={{ fontSize: '36px', color: '#8a3b12', marginBottom: '20px', fontWeight: '600' }}>
+                        Book Your Mehndi
                     </h1>
                     <p style={{ color: '#555', fontSize: '16px', lineHeight: '1.8', marginBottom: '40px' }}>
-                        We'd love to hear from you. Whether you're a farmer, dealer or institution looking for premium mulching sheets and agricultural solutions, our team is ready to help.
+                        We'd love to be part of your celebration. Tell us your date, the occasion and how many people need mehndi, and we will get back to you with designs and pricing.
                     </p>
 
                     {contact.address && (<div style={{ marginBottom: '30px' }}>
-                        <h4 style={{ color: '#0f7a43', fontSize: '20px', marginBottom: '15px', fontWeight: '600' }}>Our Office</h4>
+                        <h4 style={{ color: '#8a3b12', fontSize: '20px', marginBottom: '15px', fontWeight: '600' }}>Our Office</h4>
                         <p style={{ color: '#666', fontSize: '15px', lineHeight: '1.6' }}>
                             <strong>Office:</strong><br /><span style={{ whiteSpace: 'pre-line' }}>
                             {contact.address}</span>
@@ -120,12 +120,12 @@ export default function ContactUs() {
                     </div>)}
 
                     <div>
-                        <h4 style={{ color: '#0f7a43', fontSize: '20px', marginBottom: '15px', fontWeight: '600' }}>Contact Info</h4>
+                        <h4 style={{ color: '#8a3b12', fontSize: '20px', marginBottom: '15px', fontWeight: '600' }}>Contact Info</h4>
                         {contact.phone && (<p style={{ color: '#666', fontSize: '15px', lineHeight: '1.6', marginBottom: '5px' }}>
-                            <strong>Phone:</strong> <a href={telHref(contact.phone)} style={{ color: '#0f7a43', textDecoration: 'none', fontWeight: '600' }}>{contact.phone}</a>
+                            <strong>Phone:</strong> <a href={telHref(contact.phone)} style={{ color: '#8a3b12', textDecoration: 'none', fontWeight: '600' }}>{contact.phone}</a>
                         </p>)}
                         {contact.email && (<p style={{ color: '#666', fontSize: '15px', lineHeight: '1.6' }}>
-                            <strong>Email:</strong> <a href={`mailto:${contact.email}`} style={{ color: '#0f7a43', textDecoration: 'none' }}>{contact.email}</a>
+                            <strong>Email:</strong> <a href={`mailto:${contact.email}`} style={{ color: '#8a3b12', textDecoration: 'none' }}>{contact.email}</a>
                         </p>)}
                     </div>
                 </div>
@@ -201,7 +201,7 @@ export default function ContactUs() {
                             type="submit" 
                             disabled={loading}
                             style={{ 
-                                backgroundColor: '#0f7a43', 
+                                backgroundColor: '#8a3b12', 
                                 color: 'white', 
                                 padding: '15px 30px', 
                                 border: 'none', 

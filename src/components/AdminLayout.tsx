@@ -39,8 +39,8 @@ const AdminLayout = () => {
           </button>
 
           <Link to="/ad" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
-            <img src="/dharaa-logo.webp" alt="Dharaa" style={{ height: '32px', width: 'auto', objectFit: 'contain' }} />
-            <span style={{ fontSize: '11px', backgroundColor: '#0f7a43', color: '#fff', padding: '3px 8px', borderRadius: '4px', fontWeight: '700', letterSpacing: '0.5px' }}>
+            <img src="/bhavna-logo.webp" alt="Bhavna Arts" style={{ height: '32px', width: 'auto', objectFit: 'contain' }} />
+            <span style={{ fontSize: '11px', backgroundColor: '#8a3b12', color: '#fff', padding: '3px 8px', borderRadius: '4px', fontWeight: '700', letterSpacing: '0.5px' }}>
               ADMIN
             </span>
           </Link>
@@ -60,8 +60,8 @@ const AdminLayout = () => {
           <div className="admin-popup-drawer" onClick={(e) => e.stopPropagation()}>
             <div className="admin-popup-drawer-header">
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <img src="/dharaa-logo.webp" alt="Dharaa" style={{ height: '32px', width: 'auto' }} />
-                <span style={{ fontSize: '12px', fontWeight: '700', color: '#0f7a43', letterSpacing: '0.5px' }}>NAVIGATION</span>
+                <img src="/bhavna-logo.webp" alt="Bhavna Arts" style={{ height: '32px', width: 'auto' }} />
+                <span style={{ fontSize: '12px', fontWeight: '700', color: '#8a3b12', letterSpacing: '0.5px' }}>NAVIGATION</span>
               </div>
               <button 
                 onClick={() => setIsNavOpen(false)}
@@ -107,7 +107,7 @@ const AdminLayout = () => {
 
               <Link to="/ad/storage-cleanup" className={`admin-popup-nav-item ${isActive('/ad/storage-cleanup') ? 'active' : ''}`}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-                  <HardDrive size={20} color="#0f7a43" />
+                  <HardDrive size={20} color="#8a3b12" />
                   <span>Storage Cleanup</span>
                 </div>
                 <ChevronRight size={16} opacity={0.5} />

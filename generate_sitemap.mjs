@@ -28,7 +28,7 @@ if (!HAS_CREDENTIALS) {
     console.warn("⚠️  Supabase credentials not found - sitemap will contain static pages only.");
 }
 
-const BASE_URL = process.env.SITE_URL || 'https://agriversllp.in';
+const BASE_URL = process.env.SITE_URL || 'https://bhavnaarts.in';
 
 async function generateSitemap() {
     console.log("Fetching products from Supabase...");
@@ -56,7 +56,7 @@ async function generateSitemap() {
     // Static pages
     const staticPages = [
         { loc: '/', priority: '1.0', changefreq: 'weekly' },
-        { loc: '/products', priority: '0.8', changefreq: 'weekly' },
+        { loc: '/gallery', priority: '0.8', changefreq: 'weekly' },
         { loc: '/about-us', priority: '0.7', changefreq: 'monthly' },
         { loc: '/contact-us', priority: '0.7', changefreq: 'monthly' },
         { loc: '/general-enquiry', priority: '0.6', changefreq: 'monthly' },
@@ -73,21 +73,6 @@ async function generateSitemap() {
         xml += `    <changefreq>${page.changefreq}</changefreq>\n`;
         xml += `    <priority>${page.priority}</priority>\n`;
         xml += `  </url>\n`;
-    }
-
-    // Add dynamic product pages
-    if (products && products.length > 0) {
-        console.log(`Adding ${products.length} products to sitemap...`);
-        for (const product of products) {
-            if (product.slug) {
-                xml += `  <url>\n`;
-                xml += `    <loc>${BASE_URL}/product/${product.slug}</loc>\n`;
-                xml += `    <lastmod>${today}</lastmod>\n`;
-                xml += `    <changefreq>weekly</changefreq>\n`;
-                xml += `    <priority>0.9</priority>\n`;
-                xml += `  </url>\n`;
-            }
-        }
     }
 
     xml += `</urlset>\n`;

@@ -11,7 +11,7 @@ const NotFound: React.FC = () => {
             alignItems: 'center',
             justifyContent: 'center',
             position: 'relative',
-            backgroundColor: '#f5faf7',
+            backgroundColor: '#fbf7f3',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             padding: '20px',
@@ -32,7 +32,7 @@ const NotFound: React.FC = () => {
                     width: '100%'
                 }}
             >
-                <h1 style={{ fontSize: '100px', fontWeight: '800', color: '#0f7a43', margin: '0 0 10px 0', lineHeight: '1' }}>
+                <h1 style={{ fontSize: '100px', fontWeight: '800', color: '#8a3b12', margin: '0 0 10px 0', lineHeight: '1' }}>
                     404
                 </h1>
                 <h2 style={{ fontSize: '24px', fontWeight: '600', color: '#222', margin: '0 0 15px 0' }}>
@@ -43,7 +43,7 @@ const NotFound: React.FC = () => {
                 </p>
                 <Link to="/" style={{
                     display: 'inline-block',
-                    backgroundColor: '#0a5a31',
+                    backgroundColor: '#6b2c0c',
                     color: '#fff',
                     textDecoration: 'none',
                     padding: '14px 30px',

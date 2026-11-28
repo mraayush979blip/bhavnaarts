@@ -18,7 +18,7 @@
   top: 0;
   z-index: 900;
   background-color: #ffffff;
-  border-bottom: 1px solid #e1ece5;
+  border-bottom: 1px solid #f0e4da;
   padding: 12px 24px;
   display: flex;
   align-items: center;
@@ -30,7 +30,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background-color: #0f7a43;
+  background-color: #8a3b12;
   color: #ffffff;
   border: none;
   padding: 8px 16px;
@@ -38,7 +38,7 @@
   cursor: pointer;
   font-weight: 600;
   transition: all 0.2s ease;
-  box-shadow: 0 2px 8px rgba(15, 122, 67, 0.25);
+  box-shadow: 0 2px 8px rgba(138, 59, 18, 0.25);
 }
 
 .admin-menu-popup-btn:hover {
@@ -58,7 +58,7 @@
 
 .admin-quick-pill:hover,
 .admin-quick-pill.active {
-  background-color: #0f7a43;
+  background-color: #8a3b12;
   color: #ffffff;
 }
 
@@ -67,7 +67,7 @@
   align-items: center;
   gap: 6px;
   background: none;
-  border: 1px solid #dbe7df;
+  border: 1px solid #ecdfd4;
   padding: 8px 14px;
   border-radius: 6px;
   color: #666666;
@@ -116,11 +116,11 @@
 
 .admin-popup-drawer-header {
   padding: 20px;
-  border-bottom: 1px solid #e1ece5;
+  border-bottom: 1px solid #f0e4da;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: #f0f7f3;
+  background-color: #f8efe7;
 }
 
 .admin-popup-close-btn {
@@ -138,7 +138,7 @@
 }
 
 .admin-popup-close-btn:hover {
-  background-color: #0f7a43;
+  background-color: #8a3b12;
   color: #ffffff;
 }
 
@@ -167,20 +167,20 @@
 
 .admin-popup-nav-item:hover {
   background-color: #f7f3ed;
-  color: #0f7a43;
+  color: #8a3b12;
 }
 
 .admin-popup-nav-item.active {
-  background-color: #0f7a43;
+  background-color: #8a3b12;
   color: #ffffff;
   font-weight: 600;
-  box-shadow: 0 4px 12px rgba(15, 122, 67, 0.25);
+  box-shadow: 0 4px 12px rgba(138, 59, 18, 0.25);
 }
 
 .admin-popup-drawer-footer {
   padding: 20px;
-  border-top: 1px solid #e1ece5;
-  background-color: #f0f7f3;
+  border-top: 1px solid #f0e4da;
+  background-color: #f8efe7;
 }
 
 .admin-popup-logout-full {
@@ -295,15 +295,15 @@ form, input, textarea, select {
   display: flex;
   align-items: center;
   gap: 20px;
-  border: 1px solid #e1ece5;
+  border: 1px solid #f0e4da;
   transition: all 0.22s ease;
   position: relative;
 }
 
 .admin-stat-card-link:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(15, 122, 67, 0.12);
-  border-color: #0f7a43;
+  box-shadow: 0 10px 25px rgba(138, 59, 18, 0.12);
+  border-color: #8a3b12;
 }
 
 /* Universal Back Arrow Button */
@@ -312,7 +312,7 @@ form, input, textarea, select {
   align-items: center;
   gap: 6px;
   background-color: #ffffff;
-  border: 1px solid #e1ece5;
+  border: 1px solid #f0e4da;
   color: #555555;
   padding: 6px 14px;
   border-radius: 6px;
@@ -326,9 +326,9 @@ form, input, textarea, select {
 }
 
 .admin-back-btn:hover {
-  background-color: #0f7a43;
+  background-color: #8a3b12;
   color: #ffffff;
-  border-color: #0f7a43;
+  border-color: #8a3b12;
   transform: translateX(-2px);
 }
 
@@ -355,7 +355,7 @@ form, input, textarea, select {
 
 /* Buttons */
 .admin-btn { padding: 10px 20px; border-radius: 6px; font-weight: 500; cursor: pointer; border: none; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px; transition: 0.2s; text-decoration: none; }
-.admin-btn-primary { background-color: #0f7a43; color: white; }
+.admin-btn-primary { background-color: #8a3b12; color: white; }
 .admin-btn-primary:hover { background-color: #6a4b3d; }
 .admin-btn-secondary { background-color: white; border: 1px solid #ddd; color: #555; }
 .admin-btn-secondary:hover { background-color: #f9f9f9; }
@@ -366,7 +366,7 @@ form, input, textarea, select {
 .admin-form-group { margin-bottom: 20px; }
 .admin-form-label { display: block; margin-bottom: 8px; font-weight: 500; color: #444; font-size: 0.95rem; }
 .admin-form-input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 0.95rem; box-sizing: border-box; transition: 0.2s; font-family: inherit; }
-.admin-form-input:focus { outline: none; border-color: #0f7a43; box-shadow: 0 0 0 3px rgba(15, 122, 67, 0.1); }
+.admin-form-input:focus { outline: none; border-color: #8a3b12; box-shadow: 0 0 0 3px rgba(138, 59, 18, 0.1); }
 .admin-form-textarea { min-height: 120px; resize: vertical; }
 
 .admin-header-action { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }

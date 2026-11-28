@@ -141,8 +141,8 @@ const Login = () => {
       <div style={{ position: 'absolute', top: '30px', left: '30px' }}>
         <button 
           onClick={() => navigate('/')} 
-          style={{ display: 'flex', alignItems: 'center', gap: '6px', background: 'none', border: 'none', cursor: 'pointer', color: '#0f7a43', fontSize: '14px', fontWeight: '500', padding: '8px 12px', borderRadius: '6px', transition: 'background-color 0.2s' }}
-          onMouseOver={(e) => e.currentTarget.style.backgroundColor = 'rgba(15, 122, 67, 0.1)'}
+          style={{ display: 'flex', alignItems: 'center', gap: '6px', background: 'none', border: 'none', cursor: 'pointer', color: '#8a3b12', fontSize: '14px', fontWeight: '500', padding: '8px 12px', borderRadius: '6px', transition: 'background-color 0.2s' }}
+          onMouseOver={(e) => e.currentTarget.style.backgroundColor = 'rgba(138, 59, 18, 0.1)'}
           onMouseOut={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
         >
           <ArrowLeft size={16} />
@@ -154,7 +154,7 @@ const Login = () => {
 
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: '30px' }}>
-          <img src="/dharaa-logo.webp" alt="Dharaa" style={{ height: '40px', width: 'auto' }} />
+          <img src="/bhavna-logo.webp" alt="Bhavna Arts" style={{ height: '40px', width: 'auto' }} />
         </div>
 
         <div style={{ backgroundColor: 'white', padding: '40px', borderRadius: '8px', boxShadow: '0 4px 20px rgba(0,0,0,0.07)', border: '1px solid #eaeaea' }}>
@@ -190,7 +190,7 @@ const Login = () => {
             {/* Lockout progress bar */}
             {isLocked && (
               <div style={{ height: '4px', backgroundColor: '#f0e6d2', borderRadius: '2px', overflow: 'hidden' }}>
-                <div style={{ height: '100%', backgroundColor: '#0f7a43', borderRadius: '2px', width: `${(lockRemaining / LOCKOUT_MS) * 100}%`, transition: 'width 1s linear' }} />
+                <div style={{ height: '100%', backgroundColor: '#8a3b12', borderRadius: '2px', width: `${(lockRemaining / LOCKOUT_MS) * 100}%`, transition: 'width 1s linear' }} />
               </div>
             )}
 
@@ -256,7 +256,7 @@ const Login = () => {
               style={{
                 width: '100%',
                 padding: '13px',
-                backgroundColor: isLocked ? '#ccc' : '#0f7a43',
+                backgroundColor: isLocked ? '#ccc' : '#8a3b12',
                 color: 'white',
                 border: 'none',
                 borderRadius: '6px',
@@ -274,7 +274,7 @@ const Login = () => {
         </div>
 
         <p style={{ textAlign: 'center', fontSize: '11px', color: '#ccc', marginTop: '20px' }}>
-          Protected by reCAPTCHA · AgriVerse Admin
+          Protected by reCAPTCHA · Bhavna Arts Admin
         </p>
       </div>
     </div>

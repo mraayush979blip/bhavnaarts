@@ -10,7 +10,7 @@ const ErrorFallback: React.FC<{ error: Error, resetError: () => void }> = ({ res
             alignItems: 'center',
             justifyContent: 'center',
             position: 'relative',
-            backgroundColor: '#f5faf7',
+            backgroundColor: '#fbf7f3',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             padding: '20px',
@@ -31,7 +31,7 @@ const ErrorFallback: React.FC<{ error: Error, resetError: () => void }> = ({ res
                     width: '100%'
                 }}
             >
-                <h1 style={{ fontSize: '48px', fontWeight: '800', color: '#0f7a43', margin: '0 0 10px 0', lineHeight: '1.2' }}>
+                <h1 style={{ fontSize: '48px', fontWeight: '800', color: '#8a3b12', margin: '0 0 10px 0', lineHeight: '1.2' }}>
                     Oops!
                 </h1>
                 <h2 style={{ fontSize: '20px', fontWeight: '600', color: '#222', margin: '0 0 15px 0' }}>
@@ -47,7 +47,7 @@ const ErrorFallback: React.FC<{ error: Error, resetError: () => void }> = ({ res
                     }}
                     style={{
                         display: 'inline-block',
-                        backgroundColor: '#0a5a31',
+                        backgroundColor: '#6b2c0c',
                         color: '#fff',
                         textDecoration: 'none',
                         padding: '14px 30px',

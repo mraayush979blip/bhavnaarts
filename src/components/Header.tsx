@@ -64,7 +64,7 @@ export default function Header() {
             fontFamily: "'Manrope', sans-serif",
             fontWeight: active ? '700' as const : '500' as const,
             padding: '16px 4px',
-            borderBottom: '1px solid #e1ece5',
+            borderBottom: '1px solid #f0e4da',
             transition: 'all 0.2s cubic-bezier(0.2, 0, 0, 1)'
         };
     };
@@ -95,8 +95,8 @@ export default function Header() {
                     {/* Logo - Fixed height for 100% smooth scroll without layout shifts */}
                     <Link to="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
                         <img
-                            src="/dharaa-logo-header.webp"
-                            alt="Dharaa"
+                            src="/bhavna-logo.webp"
+                            alt="Bhavna Arts"
                             className="header-logo-img"
                         />
                     </Link>
@@ -104,7 +104,7 @@ export default function Header() {
                     {/* Desktop Navigation */}
                     <nav className="desktop-nav" style={{ display: 'none', alignItems: 'center', gap: '35px' }}>
                         <Link to="/" style={getLinkStyle('/')}>Home</Link>
-                        <Link to="/products" style={getLinkStyle('/products')}>Products</Link>
+                        <Link to="/gallery" style={getLinkStyle('/gallery')}>Gallery</Link>
 
                         <Link to="/about-us" style={getLinkStyle('/about-us')}>About Us</Link>
                         <Link to="/contact-us" style={getLinkStyle('/contact-us')}>Contact Us</Link>
@@ -114,7 +114,7 @@ export default function Header() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
                         <div className="desktop-enquire" style={{ display: 'none', alignItems: 'center', gap: '20px' }}>
                             <Link to="/general-enquiry" style={{ backgroundColor: 'var(--primary-brown)', color: 'white', padding: '12px 30px', borderRadius: '4px', textDecoration: 'none', fontWeight: '500', fontSize: '15px', transition: 'all 0.2s ease' }}>
-                                Enquire Now
+                                Book Now
                             </Link>
                         </div>
 
@@ -191,7 +191,7 @@ export default function Header() {
                         max-width: 88vw;
                         height: 100vh;
                         height: 100dvh;
-                        background: linear-gradient(180deg, #ffffff 0%, #f1f6f3 100%);
+                        background: linear-gradient(180deg, #ffffff 0%, #f6f0ea 100%);
                         box-shadow: none;
                         visibility: hidden;
                         z-index: 1002;
@@ -244,11 +244,11 @@ export default function Header() {
             {/* Mobile Nav Drawer */}
             <div className={`mobile-nav-drawer ${isMobileMenuOpen ? 'open' : ''}`}>
                 {/* Header branding & close button inside drawer */}
-                <div style={{ padding: '22px 20px 18px 20px', borderBottom: '1px solid #e1ece5', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                <div style={{ padding: '22px 20px 18px 20px', borderBottom: '1px solid #f0e4da', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
                         <img
-                            src="/dharaa-logo-header.webp"
-                            alt="Dharaa"
+                            src="/bhavna-logo.webp"
+                            alt="Bhavna Arts"
                             style={{ height: '36px', width: 'auto', objectFit: 'contain' }}
                         />
                     </div>
@@ -262,7 +262,7 @@ export default function Header() {
                             height: '38px',
                             borderRadius: '50%',
                             backgroundColor: '#ffffff',
-                            border: '1px solid #dbe7df',
+                            border: '1px solid #ecdfd4',
                             color: '#2c2c2c',
                             display: 'flex',
                             alignItems: 'center',
@@ -285,27 +285,27 @@ export default function Header() {
 
                     <Link to="/" style={getMobileLinkStyle('/')}>
                         <span>Home</span>
-                        <span style={{ fontSize: '14px', color: '#0f7a43' }}>→</span>
+                        <span style={{ fontSize: '14px', color: '#8a3b12' }}>→</span>
                     </Link>
 
-                    <Link to="/products" style={getMobileLinkStyle('/products')}>
-                        <span>All Products</span>
-                        <span style={{ fontSize: '14px', color: '#0f7a43' }}>→</span>
+                    <Link to="/gallery" style={getMobileLinkStyle('/gallery')}>
+                        <span>Gallery</span>
+                        <span style={{ fontSize: '14px', color: '#8a3b12' }}>→</span>
                     </Link>
 
                     <Link to="/about-us" style={getMobileLinkStyle('/about-us')}>
                         <span>About Us</span>
-                        <span style={{ fontSize: '14px', color: '#0f7a43' }}>→</span>
+                        <span style={{ fontSize: '14px', color: '#8a3b12' }}>→</span>
                     </Link>
 
                     <Link to="/contact-us" style={getMobileLinkStyle('/contact-us')}>
                         <span>Contact Us</span>
-                        <span style={{ fontSize: '14px', color: '#0f7a43' }}>→</span>
+                        <span style={{ fontSize: '14px', color: '#8a3b12' }}>→</span>
                     </Link>
                 </div>
 
                 {/* Drawer Footer CTA */}
-                <div style={{ padding: '20px', borderTop: '1px solid #e1ece5', backgroundColor: '#f0f7f3', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                <div style={{ padding: '20px', borderTop: '1px solid #f0e4da', backgroundColor: '#f8efe7', display: 'flex', flexDirection: 'column', gap: '10px' }}>
                     <Link to="/general-enquiry" style={{
                         display: 'flex',
                         alignItems: 'center',
@@ -323,7 +323,7 @@ export default function Header() {
                         boxShadow: '0 4px 14px rgba(121, 85, 72, 0.2)',
                         transition: 'all 0.2s ease'
                     }}>
-                        Enquire Now  →
+                        Book Now  →
                     </Link>
                 </div>
             </div>

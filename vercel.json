@@ -50,7 +50,7 @@
       ]
     },
     {
-      "source": "/(dharaa-.*|company-logo.webp)",
+      "source": "/(bhavna-.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -82,10 +82,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.agriversllp.in"
+          "value": "www.bhavnaarts.in"
         }
       ],
-      "destination": "https://agriversllp.in/$1",
+      "destination": "https://bhavnaarts.in/$1",
       "permanent": true
     }
   ]

@@ -228,41 +228,41 @@ const ProductForm = () => {
           </div>
 
           <div className="admin-form-group" style={{ gridColumn: '1 / -1', marginBottom: 0 }}>
-            <label className="admin-form-label">Specification</label>
+            <label className="admin-form-label">What You Get</label>
             <textarea
               rows={4}
               value={specification}
               onChange={(e) => setSpecification(e.target.value)}
               className="admin-form-input admin-form-textarea"
-              placeholder="e.g. &#10;• Thickness: 30 micron&#10;• UV stabilised&#10;• Roll length: 400 m"
+              placeholder="e.g. &#10;• Both hands, front &amp; back&#10;• Organic henna paste&#10;• Time: approx. 4 hours"
             />
           </div>
 
           <div className="admin-form-group" style={{ gridColumn: '1 / -1', marginBottom: 0 }}>
-            <label className="admin-form-label">Size & Dimensions</label>
+            <label className="admin-form-label">Price</label>
             <input
               type="text"
               value={plantAndOrigin}
               onChange={(e) => setPlantAndOrigin(e.target.value)}
               className="admin-form-input"
-              placeholder="e.g. Width: 4 ft (1.2 m), Length: 400 m"
+              placeholder="e.g. Starting from ₹5,100"
             />
           </div>
 
           <div className="admin-form-group" style={{ gridColumn: '1 / -1', marginBottom: 0 }}>
-            <label className="admin-form-label">Uses & Benefits</label>
+            <label className="admin-form-label">Perfect For</label>
             <textarea
               rows={4}
               value={usesAndBenefits}
               onChange={(e) => setUsesAndBenefits(e.target.value)}
               className="admin-form-input admin-form-textarea"
-              placeholder="e.g. &#10;• Natural Vitamin C&#10;• Immune system support"
+              placeholder="e.g. &#10;• Shaadi &amp; mehndi raat&#10;• Engagement"
             />
           </div>
 
           <div className="admin-form-group" style={{ gridColumn: '1 / -1', marginBottom: 0 }}>
-            <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', padding: '14px 16px', border: '1px solid #e1ece5', borderRadius: '6px', backgroundColor: showOnHome ? '#eef7f1' : '#fff' }}>
-              <input type="checkbox" checked={showOnHome} onChange={(e) => setShowOnHome(e.target.checked)} style={{ width: '18px', height: '18px', accentColor: '#0f7a43' }} />
+            <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', padding: '14px 16px', border: '1px solid #f0e4da', borderRadius: '6px', backgroundColor: showOnHome ? '#f7ede4' : '#fff' }}>
+              <input type="checkbox" checked={showOnHome} onChange={(e) => setShowOnHome(e.target.checked)} style={{ width: '18px', height: '18px', accentColor: '#8a3b12' }} />
               <span>
                 <strong style={{ display: 'block', fontSize: '14px', color: '#222' }}>Show on Home page</strong>
                 <span style={{ fontSize: '12.5px', color: '#777' }}>Up to 4 products can be featured. If none are selected, the first products added are shown.</span>
@@ -280,8 +280,8 @@ const ProductForm = () => {
               onDragLeave={(e) => handleDrag(e, 'primary')}
               onDrop={(e) => handleDrop(e, 'primary')}
               style={{ 
-                border: dragActive === 'primary' ? '2px dashed #0f7a43' : '2px dashed #ddd', 
-                backgroundColor: dragActive === 'primary' ? '#f5faf7' : '#fcfcfc',
+                border: dragActive === 'primary' ? '2px dashed #8a3b12' : '2px dashed #ddd', 
+                backgroundColor: dragActive === 'primary' ? '#fbf7f3' : '#fcfcfc',
                 borderRadius: '6px', 
                 padding: '30px', 
                 textAlign: 'center', 
@@ -296,14 +296,14 @@ const ProductForm = () => {
                   <Upload size={40} color="#ccc" style={{ margin: '0 auto' }} />
                 )}
               </div>
-              <label style={{ cursor: compressingImage === 'primary' ? 'not-allowed' : 'pointer', color: '#0f7a43', fontWeight: '500', display: 'inline-block' }}>
+              <label style={{ cursor: compressingImage === 'primary' ? 'not-allowed' : 'pointer', color: '#8a3b12', fontWeight: '500', display: 'inline-block' }}>
                 <span>{compressingImage === 'primary' ? 'Compressing...' : 'Upload a file'}</span>
                 <input type="file" style={{ display: 'none' }} accept="image/*" disabled={compressingImage === 'primary'} onChange={(e) => handleImageChange(e, 'primary')} />
               </label>
               {compressingImage === 'primary' && (
                 <div style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', backgroundColor: 'rgba(255,255,255,0.8)', padding: '20px', borderRadius: '8px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px' }}>
-                  <Loader size={24} className="animate-spin" color="#0f7a43" />
-                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#0f7a43' }}>Compressing image...</span>
+                  <Loader size={24} className="animate-spin" color="#8a3b12" />
+                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#8a3b12' }}>Compressing image...</span>
                 </div>
               )}
             </div>
@@ -317,8 +317,8 @@ const ProductForm = () => {
               onDragLeave={(e) => handleDrag(e, 'hover')}
               onDrop={(e) => handleDrop(e, 'hover')}
               style={{ 
-                border: dragActive === 'hover' ? '2px dashed #0f7a43' : '2px dashed #ddd', 
-                backgroundColor: dragActive === 'hover' ? '#f5faf7' : '#fcfcfc',
+                border: dragActive === 'hover' ? '2px dashed #8a3b12' : '2px dashed #ddd', 
+                backgroundColor: dragActive === 'hover' ? '#fbf7f3' : '#fcfcfc',
                 borderRadius: '6px', 
                 padding: '30px', 
                 textAlign: 'center', 
@@ -333,14 +333,14 @@ const ProductForm = () => {
                   <Upload size={40} color="#ccc" style={{ margin: '0 auto' }} />
                 )}
               </div>
-              <label style={{ cursor: compressingImage === 'hover' ? 'not-allowed' : 'pointer', color: '#0f7a43', fontWeight: '500', display: 'inline-block' }}>
+              <label style={{ cursor: compressingImage === 'hover' ? 'not-allowed' : 'pointer', color: '#8a3b12', fontWeight: '500', display: 'inline-block' }}>
                 <span>{compressingImage === 'hover' ? 'Compressing...' : 'Upload a file'}</span>
                 <input type="file" style={{ display: 'none' }} accept="image/*" disabled={compressingImage === 'hover'} onChange={(e) => handleImageChange(e, 'hover')} />
               </label>
               {compressingImage === 'hover' && (
                 <div style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', backgroundColor: 'rgba(255,255,255,0.8)', padding: '20px', borderRadius: '8px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px' }}>
-                  <Loader size={24} className="animate-spin" color="#0f7a43" />
-                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#0f7a43' }}>Compressing image...</span>
+                  <Loader size={24} className="animate-spin" color="#8a3b12" />
+                  <span style={{ fontSize: '14px', fontWeight: '500', color: '#8a3b12' }}>Compressing image...</span>
                 </div>
               )}
             </div>

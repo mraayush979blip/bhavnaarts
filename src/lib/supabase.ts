@@ -8,7 +8,7 @@ export const isConfigured = Boolean(supabaseUrl && supabaseAnonKey);
 
 /** Tiny stand-in so the public site can be previewed without a Supabase project. */
 function previewClient(): any {
-  const tables: Record<string, any[]> = { products: previewProducts, categories: previewCategories, site_contact: [] };
+  const tables: Record<string, any[]> = { products: previewProducts, categories: previewCategories, site_contact: [{ id: 1, address: 'Freeganj, Ujjain\nMadhya Pradesh 456010', phone: '+91 90000 00000', email: 'hello@bhavnaarts.in' }] }; // demo placeholders
   const builder = (rows: any[]) => {
     let data = [...rows];
     let one = false;
@@ -25,7 +25,8 @@ function previewClient(): any {
   };
   const failWrite = () => ({ error: { message: 'Preview mode: connect Supabase (.env.local) to save data.' }, data: null });
   return {
-    from: (t: string) => ({ ...builder(tables[t] ?? []), insert: failWrite, update: failWrite, delete: failWrite, upsert: failWrite }),
+    // Demo: enquiry forms "succeed" (nothing is saved) so the booking flow can be shown end to end.
+    from: (t: string) => ({ ...builder(tables[t] ?? []), insert: t === 'enquiries' || t === 'contact_messages' ? async () => ({ error: null, data: null }) : failWrite, update: failWrite, delete: failWrite, upsert: failWrite }),
     auth: {
       getSession: async () => ({ data: { session: null } }),
       onAuthStateChange: () => ({ data: { subscription: { unsubscribe() {} } } }),

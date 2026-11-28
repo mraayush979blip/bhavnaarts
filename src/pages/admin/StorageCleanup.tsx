@@ -408,14 +408,14 @@ const StorageCleanup = () => {
           backgroundColor: '#ffffff',
           padding: '20px',
           borderRadius: '10px',
-          border: '1px solid #e1ece5',
+          border: '1px solid #f0e4da',
           boxShadow: '0 4px 6px rgba(0,0,0,0.02)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between'
         }}>
           <div>
-            <div style={{ fontSize: '13px', color: '#0f7a43', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+            <div style={{ fontSize: '13px', color: '#8a3b12', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
               Total Storage Usage
             </div>
             <div style={{ fontSize: '1.6rem', fontWeight: '700', color: '#2c2c2c', margin: '4px 0' }}>
@@ -425,7 +425,7 @@ const StorageCleanup = () => {
               {scanning ? '...' : `${totalBucketMB} MB total size`}
             </span>
           </div>
-          <div style={{ padding: '12px', backgroundColor: '#eaf5ee', borderRadius: '10px', color: '#0f7a43' }}>
+          <div style={{ padding: '12px', backgroundColor: '#f6ebe1', borderRadius: '10px', color: '#8a3b12' }}>
             <HardDrive size={24} />
           </div>
         </div>
@@ -447,8 +447,8 @@ const StorageCleanup = () => {
             style={{
               padding: '8px 16px',
               borderRadius: '20px',
-              border: activeFilter === 'all' ? '1px solid #0f7a43' : '1px solid #eaeaea',
-              backgroundColor: activeFilter === 'all' ? '#0f7a43' : '#ffffff',
+              border: activeFilter === 'all' ? '1px solid #8a3b12' : '1px solid #eaeaea',
+              backgroundColor: activeFilter === 'all' ? '#8a3b12' : '#ffffff',
               color: activeFilter === 'all' ? '#ffffff' : '#555555',
               fontWeight: '700',
               fontSize: '13px',
@@ -610,9 +610,9 @@ const StorageCleanup = () => {
                 <th>Size</th>
                 <th style={{ cursor: 'pointer' }} onClick={handleToggleSort}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Calendar size={14} color="#0f7a43" />
+                    <Calendar size={14} color="#8a3b12" />
                     <span>Upload Date & Time</span>
-                    <ArrowUpDown size={12} color="#0f7a43" />
+                    <ArrowUpDown size={12} color="#8a3b12" />
                   </div>
                 </th>
                 <th style={{ textAlign: 'right' }}>Action</th>
@@ -637,7 +637,7 @@ const StorageCleanup = () => {
                   </td>
                   <td style={{ fontWeight: '500', fontSize: '13px', color: '#333' }}>
                     <div>{file.fullPath}</div>
-                    <a href={file.publicUrl} target="_blank" rel="noreferrer" style={{ fontSize: '11px', color: '#0f7a43', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '3px', marginTop: '2px' }}>
+                    <a href={file.publicUrl} target="_blank" rel="noreferrer" style={{ fontSize: '11px', color: '#8a3b12', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '3px', marginTop: '2px' }}>
                       <Link2 size={11} /> Open Image URL
                     </a>
                   </td>
@@ -691,7 +691,7 @@ const StorageCleanup = () => {
                       {file.createdAtDate}
                     </div>
                     <div style={{ fontSize: '11px', color: '#888', display: 'flex', alignItems: 'center', gap: '4px', marginTop: '2px' }}>
-                      <Clock size={11} color="#0f7a43" />
+                      <Clock size={11} color="#8a3b12" />
                       <span>{file.createdAtTime}</span>
                     </div>
                   </td>

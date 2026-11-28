@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
 
-// Placeholder content - confirm crops and notes with the client.
+// Placeholder content - confirm with the artist.
 const uses = [
-  { name: 'Vegetables', crops: 'Tomato, chilli, brinjal, okra, cucumber', note: 'Raised beds with drip irrigation' },
-  { name: 'Fruits', crops: 'Strawberry, watermelon, muskmelon, papaya', note: 'Keeps fruit clean and off the soil' },
-  { name: 'Cash crops', crops: 'Cotton, sugarcane, turmeric, ginger', note: 'Weed control over long crop cycles' },
-  { name: 'Orchards & plantations', crops: 'Banana, pomegranate, citrus, grapes', note: 'Moisture retention around young trees' },
-  { name: 'Greenhouse & polyhouse', crops: 'Flowers, capsicum, exotic vegetables', note: 'Even soil temperature, less humidity' },
-  { name: 'Nurseries', crops: 'Seedling beds, grow bags, flower beds', note: 'Clean beds with fewer weeds' },
+  { name: 'Shaadi', crops: 'Bridal hands & feet, family, guests', note: 'Full bridal package with team' },
+  { name: 'Sagai & Engagement', crops: 'Bride, groom name in design', note: 'Elegant half-hand designs' },
+  { name: 'Karwa Chauth & Teej', crops: 'Arabic, mandala, traditional', note: 'Group bookings at home' },
+  { name: 'Eid & Diwali', crops: 'Arabic trails, floral, minimal', note: 'Quick festive designs' },
+  { name: 'Baby Shower & Godh Bharai', crops: 'Mother-to-be, family', note: 'Special baby-themed motifs' },
+  { name: 'Parties & Kitty', crops: 'Minimal, finger caps, glitter', note: 'Fast designs for groups' },
 ];
 
 export default function UsedFor() {
@@ -15,9 +15,9 @@ export default function UsedFor() {
     <section className="uf">
       <div className="uf-inner">
         <motion.div className="uf-head" initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.7 }}>
-          <div className="uf-eyebrow">Applications</div>
-          <h2>Where our sheets are used</h2>
-          <p>From open-field vegetables to polyhouse flowers, mulching film is laid wherever soil moisture, weeds and temperature decide the harvest.</p>
+          <div className="uf-eyebrow">Occasions</div>
+          <h2>Mehndi for every celebration</h2>
+          <p>From the grand bridal mehndi raat to a quick festive design, Bhavna Arts brings the right style to every occasion.</p>
         </motion.div>
 
         <ul className="uf-list">

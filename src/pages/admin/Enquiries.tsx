@@ -86,7 +86,7 @@ const EnquiryRow = ({
         backgroundColor: enquiry.is_solved ? '#faf9f8' : '#ffffff', 
         cursor: 'pointer', 
         transition: 'all 0.2s ease',
-        borderBottom: '1px solid #e1ece5'
+        borderBottom: '1px solid #f0e4da'
       }}
       className="admin-table-row-hover"
     >
@@ -96,7 +96,7 @@ const EnquiryRow = ({
           <span style={{ fontWeight: '700', color: '#2c2c2c', fontSize: '15px' }}>{enquiry.name}</span>
           <span style={{ 
             fontSize: '11px', 
-            backgroundColor: enquiry.is_solved ? '#e6ffed' : '#eaf5ee', 
+            backgroundColor: enquiry.is_solved ? '#e6ffed' : '#f6ebe1', 
             color: enquiry.is_solved ? '#38a169' : '#d97706', 
             padding: '2px 8px', 
             borderRadius: '12px', 
@@ -114,7 +114,7 @@ const EnquiryRow = ({
           <a 
             href={`mailto:${enquiry.email}`} 
             onClick={e => e.stopPropagation()} 
-            style={{ color: '#0f7a43', textDecoration: 'none', fontWeight: '500' }}
+            style={{ color: '#8a3b12', textDecoration: 'none', fontWeight: '500' }}
           >
             ✉ {enquiry.email}
           </a>
@@ -141,7 +141,7 @@ const EnquiryRow = ({
           {enquiry.role && <div style={{ fontSize: '12px', color: '#777' }}>Role: {enquiry.role}</div>}
           {enquiry.country && (
             <div style={{ fontSize: '12px', color: '#555', marginTop: '2px', display: 'flex', alignItems: 'center', gap: '4px' }}>
-              <MapPin size={12} color="#0f7a43" /> {enquiry.country}
+              <MapPin size={12} color="#8a3b12" /> {enquiry.country}
             </div>
           )}
         </td>
@@ -151,7 +151,7 @@ const EnquiryRow = ({
       {(activeTab === 'product' || activeTab === 'general') && (
         <td style={{ verticalAlign: 'top', padding: '16px 20px', fontSize: '13px', maxWidth: '280px' }}>
           {activeTab === 'product' && (
-            <span style={{ display: 'inline-block', backgroundColor: '#f3ece6', color: '#0f7a43', padding: '4px 10px', borderRadius: '6px', fontSize: '12.5px', fontWeight: '700' }}>
+            <span style={{ display: 'inline-block', backgroundColor: '#f3ece6', color: '#8a3b12', padding: '4px 10px', borderRadius: '6px', fontSize: '12.5px', fontWeight: '700' }}>
               🌿 {enquiry.product_name}
             </span>
           )}
@@ -160,7 +160,7 @@ const EnquiryRow = ({
             <div>
               {enquiry.ingredients && enquiry.ingredients.length > 0 && (
                 <div style={{ marginBottom: '6px' }}>
-                  <span style={{ fontWeight: '700', color: '#0f7a43', fontSize: '10px', letterSpacing: '0.5px' }}>PRODUCTS REQUESTED:</span>
+                  <span style={{ fontWeight: '700', color: '#8a3b12', fontSize: '10px', letterSpacing: '0.5px' }}>PRODUCTS REQUESTED:</span>
                   <div style={{ color: '#444', fontSize: '12.5px' }}>
                     {enquiry.ingredients.map(ing => `${ing.herb} (${ing.qty || 'Standard'})`).join(', ')}
                   </div>
@@ -186,7 +186,7 @@ const EnquiryRow = ({
 
       {/* Message / Comment */}
       <td style={{ verticalAlign: 'top', padding: '16px 20px' }}>
-        <div style={{ backgroundColor: '#f8f6f3', padding: '10px 12px', borderRadius: '6px', fontSize: '12.5px', maxWidth: '300px', border: '1px solid #e1ece5' }}>
+        <div style={{ backgroundColor: '#f8f6f3', padding: '10px 12px', borderRadius: '6px', fontSize: '12.5px', maxWidth: '300px', border: '1px solid #f0e4da' }}>
           {messageText ? (
             <>
               <div style={{ whiteSpace: 'pre-wrap', color: '#333', lineHeight: '1.4' }}>{displayText}</div>
@@ -196,7 +196,7 @@ const EnquiryRow = ({
                     e.stopPropagation();
                     setIsExpanded(!isExpanded);
                   }}
-                  style={{ background: 'none', border: 'none', color: '#0f7a43', padding: 0, marginTop: '6px', cursor: 'pointer', fontWeight: '700', fontSize: '11px' }}
+                  style={{ background: 'none', border: 'none', color: '#8a3b12', padding: 0, marginTop: '6px', cursor: 'pointer', fontWeight: '700', fontSize: '11px' }}
                 >
                   {isExpanded ? 'Read less' : 'Read more'}
                 </button>
@@ -222,7 +222,7 @@ const EnquiryRow = ({
             onClick={toggleSolved}
             disabled={updating}
             style={{ 
-              backgroundColor: enquiry.is_solved ? '#ffffff' : '#0f7a43', 
+              backgroundColor: enquiry.is_solved ? '#ffffff' : '#8a3b12', 
               color: enquiry.is_solved ? '#555555' : '#ffffff', 
               border: enquiry.is_solved ? '1px solid #d5cfc7' : 'none', 
               padding: '6px 10px', 
@@ -422,7 +422,7 @@ const Enquiries = () => {
 
     // Report header rows
     const headerMetadata = [
-      `"AGRIVERSE LLP - ${typeLabel} REPORT"`,
+      `"BHAVNA ARTS - ${typeLabel} REPORT"`,
       `"Report Generated: ${new Date().toLocaleString()}"`,
       `"Filters Applied: Category: ${typeLabel} | Status: ${statusLabel} | Date Range: ${dateLabel}"`,
       `"Total Records Exported: ${exportData.length}"`,
@@ -487,7 +487,7 @@ const Enquiries = () => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', `AgriVerse_Enquiries_${exportType}_Export_${new Date().toISOString().slice(0, 10)}.csv`);
+    link.setAttribute('download', `BhavnaArts_Enquiries_${exportType}_Export_${new Date().toISOString().slice(0, 10)}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -521,7 +521,7 @@ const Enquiries = () => {
             setShowExportModal(true);
           }}
           className="admin-btn admin-btn-primary"
-          style={{ display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 4px 12px rgba(15, 122, 67, 0.25)' }}
+          style={{ display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 4px 12px rgba(138, 59, 18, 0.25)' }}
         >
           <FileSpreadsheet size={18} />
           <span>Export Excel Report</span>
@@ -553,7 +553,7 @@ const Enquiries = () => {
       </div>
       
       {/* Search & Filter Control Panel */}
-      <div style={{ backgroundColor: 'white', padding: '16px', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.02)', border: '1px solid #e1ece5', marginBottom: '20px', display: 'flex', gap: '12px', flexWrap: 'wrap', alignItems: 'center' }}>
+      <div style={{ backgroundColor: 'white', padding: '16px', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.02)', border: '1px solid #f0e4da', marginBottom: '20px', display: 'flex', gap: '12px', flexWrap: 'wrap', alignItems: 'center' }}>
         <div style={{ position: 'relative', flex: '1 1 240px' }}>
           <Search size={18} style={{ position: 'absolute', left: '12px', top: '12px', color: '#999' }} />
           <input 
@@ -567,7 +567,7 @@ const Enquiries = () => {
         </div>
         
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <Filter size={16} color="#0f7a43" />
+          <Filter size={16} color="#8a3b12" />
           <select 
             value={statusFilter} 
             onChange={(e) => setStatusFilter(e.target.value as any)}
@@ -581,7 +581,7 @@ const Enquiries = () => {
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <Calendar size={16} color="#0f7a43" />
+          <Calendar size={16} color="#8a3b12" />
           <input 
             type="date" 
             value={dateFrom}
@@ -619,12 +619,12 @@ const Enquiries = () => {
         <table className="admin-table" style={{ width: '100%', borderCollapse: 'collapse' }}>
           <thead>
             <tr>
-              <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#f5faf7', borderBottom: '2px solid #e1ece5', color: '#555', fontSize: '12px' }}>Contact Info</th>
-              {activeTab !== 'contact' && <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#f5faf7', borderBottom: '2px solid #e1ece5', color: '#555', fontSize: '12px' }}>Details</th>}
-              {activeTab === 'product' && <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#f5faf7', borderBottom: '2px solid #e1ece5', color: '#555', fontSize: '12px' }}>Product</th>}
-              {activeTab === 'general' && <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#f5faf7', borderBottom: '2px solid #e1ece5', color: '#555', fontSize: '12px' }}>Requirements</th>}
-              <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#f5faf7', borderBottom: '2px solid #e1ece5', color: '#555', fontSize: '12px' }}>Comment / Note</th>
-              <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#f5faf7', borderBottom: '2px solid #e1ece5', color: '#555', fontSize: '12px' }}>Date & Actions</th>
+              <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#fbf7f3', borderBottom: '2px solid #f0e4da', color: '#555', fontSize: '12px' }}>Contact Info</th>
+              {activeTab !== 'contact' && <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#fbf7f3', borderBottom: '2px solid #f0e4da', color: '#555', fontSize: '12px' }}>Details</th>}
+              {activeTab === 'product' && <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#fbf7f3', borderBottom: '2px solid #f0e4da', color: '#555', fontSize: '12px' }}>Product</th>}
+              {activeTab === 'general' && <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#fbf7f3', borderBottom: '2px solid #f0e4da', color: '#555', fontSize: '12px' }}>Requirements</th>}
+              <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#fbf7f3', borderBottom: '2px solid #f0e4da', color: '#555', fontSize: '12px' }}>Comment / Note</th>
+              <th style={{ padding: '14px 20px', textAlign: 'left', backgroundColor: '#fbf7f3', borderBottom: '2px solid #f0e4da', color: '#555', fontSize: '12px' }}>Date & Actions</th>
             </tr>
           </thead>
           <tbody>
@@ -673,11 +673,11 @@ const Enquiries = () => {
             width: '100%',
             maxWidth: '520px',
             boxShadow: '0 10px 30px rgba(0,0,0,0.2)',
-            border: '1px solid #e1ece5'
+            border: '1px solid #f0e4da'
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '18px', borderBottom: '1px solid #eee', paddingBottom: '12px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <FileSpreadsheet size={22} color="#0f7a43" />
+                <FileSpreadsheet size={22} color="#8a3b12" />
                 <h2 style={{ margin: 0, fontSize: '1.2rem', fontWeight: '700', color: '#2c2c2c' }}>Export Excel Report</h2>
               </div>
               <button onClick={() => setShowExportModal(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#888' }}>
@@ -754,9 +754,9 @@ const Enquiries = () => {
             </div>
 
             {/* Live Filter Matching Counter */}
-            <div style={{ backgroundColor: '#f0f7f3', border: '1px solid #e1ece5', padding: '12px 16px', borderRadius: '6px', marginBottom: '20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+            <div style={{ backgroundColor: '#f8efe7', border: '1px solid #f0e4da', padding: '12px 16px', borderRadius: '6px', marginBottom: '20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
               <span style={{ fontSize: '13px', color: '#555', fontWeight: '500' }}>Matching Records to Export:</span>
-              <span style={{ fontSize: '15px', fontWeight: '700', color: '#0f7a43' }}>
+              <span style={{ fontSize: '15px', fontWeight: '700', color: '#8a3b12' }}>
                 {getExportRecords().length} enquiries
               </span>
             </div>
@@ -796,7 +796,7 @@ const Enquiries = () => {
                   <h2 style={{ margin: 0, color: '#333', fontSize: '20px' }}>{selectedEnquiry.name}</h2>
                   <span style={{ 
                     fontSize: '11px', 
-                    backgroundColor: selectedEnquiry.is_solved ? '#e6ffed' : '#eaf5ee', 
+                    backgroundColor: selectedEnquiry.is_solved ? '#e6ffed' : '#f6ebe1', 
                     color: selectedEnquiry.is_solved ? '#38a169' : '#d97706', 
                     padding: '2px 8px', 
                     borderRadius: '12px', 
@@ -806,7 +806,7 @@ const Enquiries = () => {
                   </span>
                 </div>
                 <div style={{ color: '#777', fontSize: '13px', marginTop: '4px' }}>
-                  {new Date(selectedEnquiry.created_at).toLocaleString()} • <span style={{ textTransform: 'capitalize', fontWeight: '600', color: '#0f7a43' }}>{selectedEnquiry.type} Enquiry</span>
+                  {new Date(selectedEnquiry.created_at).toLocaleString()} • <span style={{ textTransform: 'capitalize', fontWeight: '600', color: '#8a3b12' }}>{selectedEnquiry.type} Enquiry</span>
                 </div>
               </div>
               <button onClick={() => setSelectedEnquiry(null)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#999' }}>
@@ -817,7 +817,7 @@ const Enquiries = () => {
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '25px' }}>
               <div>
                 <div style={{ fontSize: '11px', color: '#888', textTransform: 'uppercase', fontWeight: '600', marginBottom: '4px' }}>Email Address</div>
-                <a href={`mailto:${selectedEnquiry.email}`} style={{ color: '#0f7a43', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>{selectedEnquiry.email}</a>
+                <a href={`mailto:${selectedEnquiry.email}`} style={{ color: '#8a3b12', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>{selectedEnquiry.email}</a>
               </div>
               {(() => {
                 let p = selectedEnquiry.phone;
@@ -827,7 +827,7 @@ const Enquiries = () => {
                 return p ? (
                   <div>
                     <div style={{ fontSize: '11px', color: '#888', textTransform: 'uppercase', fontWeight: '600', marginBottom: '4px' }}>Phone Number</div>
-                    <a href={`tel:${p.replace(/\s+/g, '')}`} style={{ color: '#0f7a43', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>{p}</a>
+                    <a href={`tel:${p.replace(/\s+/g, '')}`} style={{ color: '#8a3b12', textDecoration: 'none', fontSize: '14px', fontWeight: '500' }}>{p}</a>
                   </div>
                 ) : null;
               })()}
@@ -852,7 +852,7 @@ const Enquiries = () => {
               {selectedEnquiry.product_name && (
                 <div>
                   <div style={{ fontSize: '11px', color: '#888', textTransform: 'uppercase', fontWeight: '600', marginBottom: '4px' }}>Product Requested</div>
-                  <div style={{ fontSize: '14px', color: '#0f7a43', fontWeight: '600' }}>🌿 {selectedEnquiry.product_name}</div>
+                  <div style={{ fontSize: '14px', color: '#8a3b12', fontWeight: '600' }}>🌿 {selectedEnquiry.product_name}</div>
                 </div>
               )}
             </div>
@@ -862,10 +862,10 @@ const Enquiries = () => {
                 <div style={{ fontSize: '11px', color: '#888', textTransform: 'uppercase', fontWeight: '600', marginBottom: '8px' }}>Requested Products</div>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px' }}>
                   <thead>
-                    <tr style={{ backgroundColor: '#f0f7f3', borderBottom: '1px solid #e1ece5' }}>
-                      <th style={{ padding: '8px 12px', textAlign: 'left', fontWeight: '600', color: '#0f7a43' }}>Product</th>
-                      <th style={{ padding: '8px 12px', textAlign: 'left', fontWeight: '600', color: '#0f7a43' }}>Form</th>
-                      <th style={{ padding: '8px 12px', textAlign: 'left', fontWeight: '600', color: '#0f7a43' }}>Quantity</th>
+                    <tr style={{ backgroundColor: '#f8efe7', borderBottom: '1px solid #f0e4da' }}>
+                      <th style={{ padding: '8px 12px', textAlign: 'left', fontWeight: '600', color: '#8a3b12' }}>Product</th>
+                      <th style={{ padding: '8px 12px', textAlign: 'left', fontWeight: '600', color: '#8a3b12' }}>Form</th>
+                      <th style={{ padding: '8px 12px', textAlign: 'left', fontWeight: '600', color: '#8a3b12' }}>Quantity</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -882,7 +882,7 @@ const Enquiries = () => {
             )}
             
             {(selectedEnquiry.end_application?.length > 0 || selectedEnquiry.documents_needed?.length > 0) && (
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '25px', backgroundColor: '#f5faf7', padding: '15px', borderRadius: '8px', border: '1px solid #e1ece5' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '25px', backgroundColor: '#fbf7f3', padding: '15px', borderRadius: '8px', border: '1px solid #f0e4da' }}>
                 {selectedEnquiry.end_application?.length > 0 && (
                   <div>
                     <div style={{ fontSize: '11px', color: '#888', textTransform: 'uppercase', fontWeight: '600', marginBottom: '6px' }}>Applications</div>
@@ -911,7 +911,7 @@ const Enquiries = () => {
               return msg ? (
                 <div style={{ marginBottom: '25px' }}>
                   <div style={{ fontSize: '11px', color: '#888', textTransform: 'uppercase', fontWeight: '600', marginBottom: '8px' }}>Additional Message</div>
-                  <div style={{ backgroundColor: '#f5faf7', padding: '15px', borderRadius: '8px', fontSize: '14px', color: '#333', lineHeight: '1.6', whiteSpace: 'pre-wrap', border: '1px solid #e1ece5' }}>
+                  <div style={{ backgroundColor: '#fbf7f3', padding: '15px', borderRadius: '8px', fontSize: '14px', color: '#333', lineHeight: '1.6', whiteSpace: 'pre-wrap', border: '1px solid #f0e4da' }}>
                     {msg}
                   </div>
                 </div>
@@ -949,7 +949,7 @@ const tabStyle = {
   gap: '8px',
   padding: '10px 20px',
   backgroundColor: 'white',
-  border: '1px solid #e1ece5',
+  border: '1px solid #f0e4da',
   borderRadius: '8px',
   color: '#555',
   fontSize: '14px',
@@ -962,10 +962,10 @@ const tabStyle = {
 };
 
 const activeTabStyle = {
-  backgroundColor: '#0f7a43',
+  backgroundColor: '#8a3b12',
   color: 'white',
-  borderColor: '#0f7a43',
-  boxShadow: '0 4px 10px rgba(15, 122, 67, 0.2)'
+  borderColor: '#8a3b12',
+  boxShadow: '0 4px 10px rgba(138, 59, 18, 0.2)'
 };
 
 const badgeStyle = {

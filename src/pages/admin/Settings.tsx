@@ -341,7 +341,7 @@ export default function Settings() {
             <div style={{ backgroundColor: 'white', padding: '30px', borderRadius: '8px', boxShadow: '0 4px 6px rgba(0,0,0,0.02)', border: '1px solid #eaeaea' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                        <Server size={22} style={{ color: '#0f7a43' }} />
+                        <Server size={22} style={{ color: '#8a3b12' }} />
                         <h2 style={{ fontSize: '1.2rem', fontWeight: '600', color: '#333', margin: 0 }}>Database & Storage Usage Health</h2>
                     </div>
                     <button 
@@ -355,10 +355,10 @@ export default function Settings() {
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '20px' }}>
                     {/* Media Storage Bucket */}
-                    <div style={{ backgroundColor: '#f5faf7', padding: '20px', borderRadius: '8px', border: '1px solid #eee6df' }}>
+                    <div style={{ backgroundColor: '#fbf7f3', padding: '20px', borderRadius: '8px', border: '1px solid #eee6df' }}>
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '600', color: '#2c2c2c' }}>
-                                <HardDrive size={18} color="#0f7a43" />
+                                <HardDrive size={18} color="#8a3b12" />
                                 <span>Supabase Storage Bucket</span>
                             </div>
                             <span style={{ fontSize: '11px', color: '#38a169', backgroundColor: '#e6ffed', padding: '2px 8px', borderRadius: '10px', fontWeight: '700' }}>
@@ -376,7 +376,7 @@ export default function Settings() {
                                 <div style={{ 
                                     height: '100%', 
                                     width: `${Math.max(3, storageMetrics.usedPercent)}%`, 
-                                    backgroundColor: storageMetrics.usedPercent > 90 ? '#dc2626' : storageMetrics.usedPercent > 75 ? '#d97706' : '#0f7a43', 
+                                    backgroundColor: storageMetrics.usedPercent > 90 ? '#dc2626' : storageMetrics.usedPercent > 75 ? '#d97706' : '#8a3b12', 
                                     borderRadius: '5px',
                                     transition: 'width 0.4s ease' 
                                 }} />
@@ -390,7 +390,7 @@ export default function Settings() {
                     </div>
 
                     {/* Database Health Breakdown */}
-                    <div style={{ backgroundColor: '#f5faf7', padding: '20px', borderRadius: '8px', border: '1px solid #eee6df' }}>
+                    <div style={{ backgroundColor: '#fbf7f3', padding: '20px', borderRadius: '8px', border: '1px solid #eee6df' }}>
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '600', color: '#2c2c2c' }}>
                                 <Database size={18} color="#4f46e5" />

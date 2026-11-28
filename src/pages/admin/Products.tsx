@@ -246,7 +246,7 @@ const Products = () => {
                       type="checkbox"
                       title="Show on Home page"
                       checked={!!product.show_on_home}
-                      style={{ width: '18px', height: '18px', accentColor: '#0f7a43', cursor: 'pointer' }}
+                      style={{ width: '18px', height: '18px', accentColor: '#8a3b12', cursor: 'pointer' }}
                       onChange={async (e) => {
                         const checked = e.target.checked;
                         const featured = products.filter(p => p.show_on_home).length;
@@ -316,7 +316,7 @@ const Products = () => {
                 value={bulkTitles}
                 onChange={(e) => setBulkTitles(e.target.value)}
                 className="admin-form-input admin-form-textarea"
-                placeholder="Silver Black Mulch Film&#10;Black Mulch Film&#10;Biodegradable Mulch Film"
+                placeholder="Bridal Full Hand Mehndi&#10;Arabic Mehndi&#10;Feet Mehndi"
                 style={{ fontFamily: 'monospace', whiteSpace: 'pre-wrap' }}
               />
               <p style={{ fontSize: '12px', color: '#666', marginTop: '5px' }}>

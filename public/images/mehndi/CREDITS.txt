@@ -1,0 +1,23 @@
+Demo stock photos from Wikimedia Commons. CC BY / CC BY-SA require crediting the author; CC0 needs no credit.
+Replace with Bhavna Arts' own work before launch.
+
+why-application.webp - Henna application.jpg - Sutha Kamal - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Henna_application.jpg
+why-artist-at-work.webp - Bridal mehndi (henna) is a central wedding tradition 08.jpg - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_08.jpg
+why-bridal-detail.webp - Mehndi front.JPG - AKS.9955 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mehndi_front.JPG
+why-bridal-hands.webp - Mehndi tatoo for wedding in India.jpg - DADEVAL - CC0 - https://commons.wikimedia.org/wiki/File:Mehndi_tatoo_for_wedding_in_India.jpg
+why-arabic-back.webp - Mehndi decoration on back side of hands.jpg - Msansari4011 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mehndi_decoration_on_back_side_of_hands.jpg
+why-art-detail.webp - Bridal Mehndi Designs.JPG - Saijagata - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_Mehndi_Designs.JPG
+design-bridal-full-1.webp - Full hand Mehendi design.jpg - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Full_hand_Mehendi_design.jpg
+design-bridal-full-2.webp - Henna Adorned Hands.jpg - Kishan.b.baraiya - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Henna_Adorned_Hands.jpg
+design-arabic-1.webp - Mehndi design photography.jpg - Obusaranya sekar - CC0 - https://commons.wikimedia.org/wiki/File:Mehndi_design_photography.jpg
+design-arabic-2.webp - Simple mehendi design.jpg - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Simple_mehendi_design.jpg
+design-simple-1.webp - Girl hand with mehendi design,Chitwan, Nepal (33046791480).jpg - Jonny - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Girl_hand_with_mehendi_design,Chitwan,_Nepal_(33046791480).jpg
+design-simple-2.webp - Bridal mehndi (henna) is a central wedding tradition 10.jpg - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_10.jpg
+design-feet-1.webp - Bridal feet.jpg - Daniel Msirikale - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_feet.jpg
+design-feet-2.webp - Bridal Tatts.jpg - Daniel Msirikale - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_Tatts.jpg
+design-full-arm-1.webp - Art of Mehendi.jpg - Phadke09 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Art_of_Mehendi.jpg
+design-full-arm-2.webp - Bridal mehndi (henna) is a central wedding tradition 04.jpg - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_04.jpg
+design-floral-1.webp - Mehendi design.jpg - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Mehendi_design.jpg
+design-floral-2.webp - MEHNDI-93.jpg - Antony Trivet - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:MEHNDI-93.jpg
+
+hero-1..5.webp (home page slideshow, in this order): Mehndi tatoo for wedding in India.jpg (DADEVAL, CC0), Bridal mehndi (henna) is a central wedding tradition 02.jpg (Goutam1962, CC BY-SA 4.0), Mehndi decoration on back side of hands.jpg (Msansari4011, CC BY-SA 4.0), Mehndi front.JPG (AKS.9955, CC BY-SA 4.0), Bridal Mehndi.JPG (Iramuthusamy, CC BY-SA 3.0)

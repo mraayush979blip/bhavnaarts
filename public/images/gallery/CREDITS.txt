@@ -1,0 +1,35 @@
+Gallery demo photos from Wikimedia Commons. Each photo's credit is also shown in the gallery viewer.
+Replace with Bhavna Arts' own work before launch.
+
+g01.webp / g01-sm.webp - DADEVAL - CC0 - https://commons.wikimedia.org/wiki/File:Mehndi_tatoo_for_wedding_in_India.jpg
+g02.webp / g02-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_02.jpg
+g03.webp / g03-sm.webp - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Full_hand_Mehendi_design.jpg
+g04.webp / g04-sm.webp - Iramuthusamy - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bridal_Mehndi.JPG
+g05.webp / g05-sm.webp - Sutha Kamal - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Mehndi_hands.jpg
+g06.webp / g06-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_04.jpg
+g07.webp / g07-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_12.jpg
+g08.webp / g08-sm.webp - Kishan.b.baraiya - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Henna_Adorned_Hands.jpg
+g09.webp / g09-sm.webp - Saijagata - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_Mehndi_Designs.JPG
+g10.webp / g10-sm.webp - AKS.9955 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mehndi_front.JPG
+g11.webp / g11-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_10.jpg
+g12.webp / g12-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_13.jpg
+g13.webp / g13-sm.webp - Msansari4011 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mehndi_decoration_on_back_side_of_hands.jpg
+g14.webp / g14-sm.webp - Obusaranya sekar - CC0 - https://commons.wikimedia.org/wiki/File:Mehndi_design_photography.jpg
+g15.webp / g15-sm.webp - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Simple_mehendi_design.jpg
+g16.webp / g16-sm.webp - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Mehendi_design.jpg
+g17.webp / g17-sm.webp - Daniel Msirikale - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_Details.jpg
+g18.webp / g18-sm.webp - Antony Trivet - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:MEHNDI-93.jpg
+g19.webp / g19-sm.webp - Jonny - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Girl_hand_with_mehendi_design,Chitwan,_Nepal_(33046791480).jpg
+g20.webp / g20-sm.webp - Sumaiya fathina - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Arabic_design.jpg
+g21.webp / g21-sm.webp - Sumaiya fathina - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Backhand_design.jpg
+g22.webp / g22-sm.webp - Antony Trivet - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:MEHNDI-94.jpg
+g23.webp / g23-sm.webp - AmanAgrahari01 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Indian_Mehndi_Culture_(1)_05.jpg
+g24.webp / g24-sm.webp - Daniel Msirikale - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_feet.jpg
+g25.webp / g25-sm.webp - Daniel Msirikale - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_Tatts.jpg
+g26.webp / g26-sm.webp - Phadke09 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Art_of_Mehendi.jpg
+g27.webp / g27-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_15.jpg
+g28.webp / g28-sm.webp - Thamizhpparithi Maari - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Henna_application_in_hand.jpg
+g29.webp / g29-sm.webp - Manju Thilagavathi - CC0 - https://commons.wikimedia.org/wiki/File:Front_and_back_hand_mehendi_design.jpg
+g30.webp / g30-sm.webp - Goutam1962 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bridal_mehndi_(henna)_is_a_central_wedding_tradition_08.jpg
+g31.webp / g31-sm.webp - Sutha Kamal - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Henna_application.jpg
+g32.webp / g32-sm.webp - TAPAS KUMAR HALDER - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mehndi_designs_hand.jpg

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /ad
 Disallow: /ad/
 
-Sitemap: https://agriversllp.in/sitemap.xml
+Sitemap: https://bhavnaarts.in/sitemap.xml

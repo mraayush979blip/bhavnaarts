@@ -8,11 +8,11 @@ import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 import { clientBotCheck, verifyRecaptchaToken, getFormOpenTime } from '../lib/botProtection';
 
 const END_APPLICATIONS = [
-  'Vegetables', 'Fruits', 'Flowers', 'Sugarcane / Cotton', 'Greenhouse / Polyhouse', 'Orchard', 'Nursery', 'Other'
+  'Shaadi', 'Sagai / Engagement', 'Karwa Chauth', 'Teej', 'Eid', 'Diwali', 'Baby Shower', 'Party', 'Other'
 ];
 
 const DOCUMENTS = [
-  'Price quote', 'Free sample', 'Bulk / dealer pricing', 'Delivery details', 'Product guidance', 'Not sure yet'
+  'Price quote', 'Design samples', 'Home visit', 'Group booking', 'Design guidance', 'Not sure yet'
 ];
 
 export default function GeneralEnquiry() {
@@ -149,21 +149,21 @@ export default function GeneralEnquiry() {
 
   if (success) {
     return (
-      <div style={{ backgroundColor: '#f5faf7', padding: '100px 15px', textAlign: 'center', minHeight: '60vh' }}>
-        <h2 style={{ fontSize: '36px', color: '#0f7a43', marginBottom: '20px' }}>Thank You!</h2>
+      <div style={{ backgroundColor: '#fbf7f3', padding: '100px 15px', textAlign: 'center', minHeight: '60vh' }}>
+        <h2 style={{ fontSize: '36px', color: '#8a3b12', marginBottom: '20px' }}>Thank You!</h2>
         <p style={{ fontSize: '18px', color: '#555', marginBottom: '30px' }}>Your enquiry has been submitted. We will get back to you shortly.</p>
-        <Link to="/" style={{ display: 'inline-block', backgroundColor: '#0f7a43', color: 'white', padding: '12px 30px', borderRadius: '4px', textDecoration: 'none' }}>Return to Home</Link>
+        <Link to="/" style={{ display: 'inline-block', backgroundColor: '#8a3b12', color: 'white', padding: '12px 30px', borderRadius: '4px', textDecoration: 'none' }}>Return to Home</Link>
       </div>
     );
   }
 
   return (
-    <div style={{ backgroundColor: '#f5faf7', padding: '60px 15px', minHeight: '100vh' }}>
+    <div style={{ backgroundColor: '#fbf7f3', padding: '60px 15px', minHeight: '100vh' }}>
       <div className="container" style={{ maxWidth: '900px', margin: '0 auto' }}>
         <div className="ge-header" style={{ textAlign: 'center', marginBottom: '50px' }}>
-          <h1 className="ge-title" style={{ fontSize: '42px', color: '#333', marginBottom: '15px' }}>Tell us what you need.</h1>
-          <p style={{ fontSize: '18px', color: '#0f7a43', fontStyle: 'italic' }}>
-            "Even a partial enquiry helps us recommend the right mulching film for your crop."
+          <h1 className="ge-title" style={{ fontSize: '42px', color: '#333', marginBottom: '15px' }}>Book your mehndi.</h1>
+          <p style={{ fontSize: '18px', color: '#8a3b12', fontStyle: 'italic' }}>
+            "Share your date and occasion, and we will suggest the perfect design for you."
           </p>
         </div>
 
@@ -182,8 +182,8 @@ export default function GeneralEnquiry() {
 
           {/* Section 1: Basic Info */}
           <div className="ge-section" style={{ backgroundColor: 'white', padding: '40px', borderRadius: '12px', border: '1px solid #eaeaea', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#0f7a43', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-              Basic Info <span style={{ backgroundColor: '#f0e6d2', color: '#0f7a43', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>REQUIRED</span>
+            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#8a3b12', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+              Basic Info <span style={{ backgroundColor: '#f0e6d2', color: '#8a3b12', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>REQUIRED</span>
             </h3>
 
             <div className="ge-grid-2" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
@@ -192,12 +192,12 @@ export default function GeneralEnquiry() {
                 <input type="text" name="name" value={formData.name} onChange={handleInputChange} required style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box' }} placeholder="Your full name" />
               </div>
               <div>
-                <label style={{ display: 'block', fontSize: '14px', color: '#555', marginBottom: '8px' }}>Company / Farm Name</label>
+                <label style={{ display: 'block', fontSize: '14px', color: '#555', marginBottom: '8px' }}>Event Date / Venue</label>
                 <input type="text" name="company" value={formData.company} onChange={handleInputChange} style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box' }} placeholder="Brand or company name" />
               </div>
               <div>
                 <label style={{ display: 'block', fontSize: '14px', color: '#555', marginBottom: '8px' }}>Email *</label>
-                <input type="email" name="email" value={formData.email} onChange={handleInputChange} required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address" style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box' }} placeholder="you@company.com" />
+                <input type="email" name="email" value={formData.email} onChange={handleInputChange} required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address" style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box' }} placeholder="you@example.com" />
               </div>
               <div>
                 <label style={{ display: 'block', fontSize: '14px', color: '#555', marginBottom: '8px' }}>WhatsApp / Phone *</label>
@@ -212,22 +212,22 @@ export default function GeneralEnquiry() {
               </div>
               <div>
                 <label style={{ display: 'block', fontSize: '14px', color: '#555', marginBottom: '8px' }}>Location (City / State)</label>
-                <input type="text" name="country" value={formData.country} onChange={handleInputChange} style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box' }} placeholder="e.g. United States" />
+                <input type="text" name="country" value={formData.country} onChange={handleInputChange} style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box' }} placeholder="e.g. Freeganj, Ujjain" />
               </div>
             </div>
           </div>
 
           {/* Section 2: Products Needed */}
           <div className="ge-section" style={{ backgroundColor: 'white', padding: '40px', borderRadius: '12px', border: '1px solid #eaeaea', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#0f7a43', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-              Products Needed <span style={{ backgroundColor: '#f0f0f0', color: '#666', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>OPTIONAL</span>
+            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#8a3b12', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+              Designs <span style={{ backgroundColor: '#f0f0f0', color: '#666', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>OPTIONAL</span>
             </h3>
-            <p style={{ fontSize: '14px', color: '#777', marginBottom: '25px' }}>Select the products you need. Add up to 10 rows — you can leave thickness or quantity blank if you're not sure yet.</p>
+            <p style={{ fontSize: '14px', color: '#777', marginBottom: '25px' }}>Pick the designs you like. Add a row for each person or style, and leave anything blank if you're not sure yet.</p>
 
             <div className="ge-ingredient-header" style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 40px', gap: '15px', marginBottom: '15px' }}>
-              <div style={{ fontSize: '12px', fontWeight: 'bold', color: '#888', letterSpacing: '1px' }}>PRODUCT</div>
-              <div style={{ fontSize: '12px', fontWeight: 'bold', color: '#888', letterSpacing: '1px' }}>THICKNESS / TYPE</div>
-              <div style={{ fontSize: '12px', fontWeight: 'bold', color: '#888', letterSpacing: '1px' }}>EST. QUANTITY</div>
+              <div style={{ fontSize: '12px', fontWeight: 'bold', color: '#888', letterSpacing: '1px' }}>DESIGN</div>
+              <div style={{ fontSize: '12px', fontWeight: 'bold', color: '#888', letterSpacing: '1px' }}>HANDS / FEET</div>
+              <div style={{ fontSize: '12px', fontWeight: 'bold', color: '#888', letterSpacing: '1px' }}>NO. OF PEOPLE</div>
               <div></div>
             </div>
 
@@ -235,25 +235,25 @@ export default function GeneralEnquiry() {
               <div key={idx} className="ge-ingredient-row" style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 40px', gap: '15px', marginBottom: '15px', alignItems: 'start' }}>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                   <select value={ing.herb} onChange={(e) => handleIngredientChange(idx, 'herb', e.target.value)} style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box', backgroundColor: '#f9f9f9', appearance: 'auto', outline: 'none' }}>
-                    <option value="">Select product...</option>
+                    <option value="">Select design...</option>
                     <option value="Other">Other (Please specify)</option>
                     {productOptions.map(p => (
                       <option key={p.title} value={p.title}>{p.title}</option>
                     ))}
                   </select>
                   {ing.herb === 'Other' && (
-                    <input type="text" value={ing.herbCustom} onChange={(e) => handleIngredientChange(idx, 'herbCustom', e.target.value)} placeholder="Type product name" style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box', backgroundColor: '#fff' }} />
+                    <input type="text" value={ing.herbCustom} onChange={(e) => handleIngredientChange(idx, 'herbCustom', e.target.value)} placeholder="Describe the design" style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box', backgroundColor: '#fff' }} />
                   )}
                 </div>
                 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                   <select value={ing.form} onChange={(e) => handleIngredientChange(idx, 'form', e.target.value)} style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box', backgroundColor: '#f9f9f9', appearance: 'auto', outline: 'none' }}>
-                    <option value="">Select thickness...</option>
-                    <option value="25 micron">25 micron</option>
-                    <option value="30 micron">30 micron</option>
-                    <option value="40 micron">40 micron</option>
-                    <option value="50 micron">50 micron</option>
-                    <option value="Perforated">Perforated</option>
+                    <option value="">Select...</option>
+                    <option value="Hands - palm only">Hands - palm only</option>
+                    <option value="Hands - front & back">Hands - front & back</option>
+                    <option value="Hands up to elbow">Hands up to elbow</option>
+                    <option value="Feet">Feet</option>
+                    <option value="Hands & feet">Hands & feet</option>
                     <option value="Other">Other</option>
                   </select>
                   {ing.form === 'Other' && (
@@ -263,12 +263,12 @@ export default function GeneralEnquiry() {
                 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                   <select value={ing.qty} onChange={(e) => handleIngredientChange(idx, 'qty', e.target.value)} style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box', backgroundColor: '#f9f9f9', appearance: 'auto', outline: 'none' }}>
-                    <option value="">Select qty...</option>
-                    <option value="< 5 rolls">&lt; 5 rolls</option>
-                    <option value="5-20 rolls">5-20 rolls</option>
-                    <option value="20-100 rolls">20-100 rolls</option>
-                    <option value="100-500 rolls">100-500 rolls</option>
-                    <option value="500+ rolls">500+ rolls</option>
+                    <option value="">Select...</option>
+                    <option value="1 person">1 person</option>
+                    <option value="2-5 people">2-5 people</option>
+                    <option value="6-15 people">6-15 people</option>
+                    <option value="16-30 people">16-30 people</option>
+                    <option value="30+ people">30+ people</option>
                     <option value="Other">Other</option>
                   </select>
                   {ing.qty === 'Other' && (
@@ -283,16 +283,16 @@ export default function GeneralEnquiry() {
             ))}
 
             {ingredients.length < 10 && (
-              <button type="button" onClick={addIngredientRow} style={{ display: 'flex', alignItems: 'center', gap: '5px', background: 'none', border: '1px dashed #0f7a43', color: '#0f7a43', padding: '8px 15px', borderRadius: '4px', cursor: 'pointer', fontSize: '14px', marginTop: '10px' }}>
-                <Plus size={16} /> Add another product
+              <button type="button" onClick={addIngredientRow} style={{ display: 'flex', alignItems: 'center', gap: '5px', background: 'none', border: '1px dashed #8a3b12', color: '#8a3b12', padding: '8px 15px', borderRadius: '4px', cursor: 'pointer', fontSize: '14px', marginTop: '10px' }}>
+                <Plus size={16} /> Add another design
               </button>
             )}
           </div>
 
-          {/* Section 3: Crop / Use */}
+          {/* Section 3: Occasion */}
           <div className="ge-section" style={{ backgroundColor: 'white', padding: '40px', borderRadius: '12px', border: '1px solid #eaeaea', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#0f7a43', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-              Crop / Use <span style={{ backgroundColor: '#f0f0f0', color: '#666', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>OPTIONAL</span>
+            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#8a3b12', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+              Occasion <span style={{ backgroundColor: '#f0f0f0', color: '#666', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>OPTIONAL</span>
             </h3>
 
             <div className="ge-pills" style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
@@ -304,9 +304,9 @@ export default function GeneralEnquiry() {
                   style={{
                     padding: '8px 16px',
                     borderRadius: '30px',
-                    border: endApplications.includes(app) ? '1px solid #0f7a43' : '1px solid #ddd',
-                    backgroundColor: endApplications.includes(app) ? '#f5faf7' : 'white',
-                    color: endApplications.includes(app) ? '#0f7a43' : '#555',
+                    border: endApplications.includes(app) ? '1px solid #8a3b12' : '1px solid #ddd',
+                    backgroundColor: endApplications.includes(app) ? '#fbf7f3' : 'white',
+                    color: endApplications.includes(app) ? '#8a3b12' : '#555',
                     cursor: 'pointer',
                     fontSize: '13px',
                     whiteSpace: 'nowrap',
@@ -321,7 +321,7 @@ export default function GeneralEnquiry() {
 
           {/* Section 4: What Do You Need? */}
           <div className="ge-section" style={{ backgroundColor: 'white', padding: '40px', borderRadius: '12px', border: '1px solid #eaeaea', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#0f7a43', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#8a3b12', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
               What Do You Need? <span style={{ backgroundColor: '#f0f0f0', color: '#666', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>OPTIONAL</span>
             </h3>
 
@@ -334,9 +334,9 @@ export default function GeneralEnquiry() {
                   style={{
                     padding: '8px 16px',
                     borderRadius: '30px',
-                    border: documents.includes(doc) ? '1px solid #0f7a43' : '1px solid #ddd',
-                    backgroundColor: documents.includes(doc) ? '#f5faf7' : 'white',
-                    color: documents.includes(doc) ? '#0f7a43' : '#555',
+                    border: documents.includes(doc) ? '1px solid #8a3b12' : '1px solid #ddd',
+                    backgroundColor: documents.includes(doc) ? '#fbf7f3' : 'white',
+                    color: documents.includes(doc) ? '#8a3b12' : '#555',
                     cursor: 'pointer',
                     fontSize: '13px',
                     whiteSpace: 'nowrap',
@@ -351,7 +351,7 @@ export default function GeneralEnquiry() {
 
           {/* Section 5: Anything Else */}
           <div className="ge-section" style={{ backgroundColor: 'white', padding: '40px', borderRadius: '12px', border: '1px solid #eaeaea', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#0f7a43', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <h3 style={{ fontSize: '14px', textTransform: 'uppercase', color: '#8a3b12', fontWeight: 'bold', letterSpacing: '1px', marginBottom: '25px', display: 'flex', alignItems: 'center', gap: '10px' }}>
               Anything Else <span style={{ backgroundColor: '#f0f0f0', color: '#666', padding: '2px 8px', borderRadius: '10px', fontSize: '10px' }}>OPTIONAL</span>
             </h3>
 
@@ -360,7 +360,7 @@ export default function GeneralEnquiry() {
               value={formData.message}
               onChange={handleInputChange}
               rows={4}
-              placeholder="Land size, crop, width/length required, delivery location, or any question you have for us..."
+              placeholder="Event date and time, venue / area in Ujjain, design ideas, or any question you have for us..."
               style={{ width: '100%', padding: '15px', borderRadius: '6px', border: '1px solid #ddd', boxSizing: 'border-box', fontFamily: 'inherit', fontSize: '15px', backgroundColor: '#f9f9f9', resize: 'vertical' }}
             ></textarea>
           </div>
@@ -370,7 +370,7 @@ export default function GeneralEnquiry() {
               type="submit"
               disabled={loading}
               style={{
-                backgroundColor: '#0f7a43',
+                backgroundColor: '#8a3b12',
                 color: 'white',
                 padding: '16px 40px',
                 borderRadius: '8px',

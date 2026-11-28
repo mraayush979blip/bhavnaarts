@@ -145,7 +145,7 @@ const Dashboard = () => {
           <div className="admin-stat-card-link" style={{ flexDirection: 'column', alignItems: 'stretch' }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <div style={{ padding: '10px', backgroundColor: '#eaf5ee', borderRadius: '8px', color: '#0f7a43' }}>
+                <div style={{ padding: '10px', backgroundColor: '#f6ebe1', borderRadius: '8px', color: '#8a3b12' }}>
                   <HardDrive size={22} />
                 </div>
                 <div>
@@ -169,7 +169,7 @@ const Dashboard = () => {
                 <div style={{ 
                   height: '100%', 
                   width: `${Math.max(2, storageInfo.usedPercent)}%`, 
-                  backgroundColor: storageInfo.usedPercent > 80 ? '#e53e3e' : '#0f7a43', 
+                  backgroundColor: storageInfo.usedPercent > 80 ? '#e53e3e' : '#8a3b12', 
                   borderRadius: '4px', 
                   transition: 'width 0.5s ease-in-out' 
                 }}></div>
@@ -178,7 +178,7 @@ const Dashboard = () => {
 
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', color: '#666', borderTop: '1px solid #f4f0eb', paddingTop: '10px' }}>
               <span>{storageInfo.fileCount} Storage Files</span>
-              <span style={{ color: '#0f7a43', fontWeight: '600' }}>Open Storage Bucket Manager ➔</span>
+              <span style={{ color: '#8a3b12', fontWeight: '600' }}>Open Storage Bucket Manager ➔</span>
             </div>
           </div>
         </Link>
@@ -203,13 +203,13 @@ const Dashboard = () => {
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '10px', textAlign: 'center', padding: '12px 0', backgroundColor: '#f5faf7', borderRadius: '6px', marginBottom: '8px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '10px', textAlign: 'center', padding: '12px 0', backgroundColor: '#fbf7f3', borderRadius: '6px', marginBottom: '8px' }}>
             <div>
-              <div style={{ fontSize: '16px', fontWeight: '700', color: '#0f7a43' }}>{stats.products}</div>
+              <div style={{ fontSize: '16px', fontWeight: '700', color: '#8a3b12' }}>{stats.products}</div>
               <div style={{ fontSize: '11px', color: '#777' }}>Products</div>
             </div>
             <div>
-              <div style={{ fontSize: '16px', fontWeight: '700', color: '#0f7a43' }}>{stats.enquiries}</div>
+              <div style={{ fontSize: '16px', fontWeight: '700', color: '#8a3b12' }}>{stats.enquiries}</div>
               <div style={{ fontSize: '11px', color: '#777' }}>Enquiries</div>
             </div>
           </div>

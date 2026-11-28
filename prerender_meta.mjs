@@ -3,15 +3,15 @@
 import fs from 'fs';
 import path from 'path';
 
-const BASE = (process.env.SITE_URL || 'https://agriversllp.in').replace(/\/$/, '');
+const BASE = (process.env.SITE_URL || 'https://bhavnaarts.in').replace(/\/$/, '');
 const dist = 'dist';
 const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 
 const pages = {
-  'products': ['Mulching Sheet Products | Dharaa by AgriVerse LLP', 'Browse the Dharaa range of premium agricultural mulching sheets by AgriVerse LLP. Request a quote for farm, bulk and dealer orders.'],
-  'about-us': ['About AgriVerse LLP | Mulching Sheet Manufacturer | Dharaa', 'AgriVerse LLP is a farmer-focused agricultural manufacturer. Dharaa is our brand of premium mulching sheets built from real field feedback.'],
-  'contact-us': ['Contact AgriVerse LLP | Mulching Sheet Enquiries | Dharaa', 'Contact AgriVerse LLP for Dharaa mulching sheets: farm orders, bulk and dealer enquiries, quotes and product guidance.'],
-  'general-enquiry': ['Enquire Now | Dharaa Mulching Sheets | AgriVerse LLP', 'Send an enquiry to AgriVerse LLP for Dharaa mulching sheets: price quote, free sample, bulk and dealer pricing.'],
+  'gallery': ['Mehndi Gallery | Bhavna Arts, Ujjain', 'Browse bridal, Arabic, minimal, feet and full-arm mehndi by Bhavna Arts, mehndi artist in Ujjain. Find your design and book your date.'],
+  'about-us': ['About Bhavna Arts | Bhavna Agnihotri, Mehndi Artist in Ujjain', 'Meet Bhavna Agnihotri, founder of Bhavna Arts in Ujjain, creating bridal, Arabic and party mehndi with fresh organic henna.'],
+  'contact-us': ['Contact Bhavna Arts | Book Mehndi in Ujjain', 'Contact Bhavna Arts to book bridal, Arabic or party mehndi in Ujjain. Home visits and group bookings.'],
+  'general-enquiry': ['Book Mehndi | Bhavna Arts, Ujjain', 'Book bridal, Arabic or party mehndi with Bhavna Arts in Ujjain. Share your date and occasion.'],
 };
 
 for (const [route, [title, desc]] of Object.entries(pages)) {

@@ -1,5 +1,5 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 
 // Prevent browser from restoring scroll position on reload
 if (typeof window !== 'undefined' && 'scrollRestoration' in window.history) {
@@ -9,8 +9,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { GoogleReCaptchaProvider } from 'react-google-recaptcha-v3';
 import Layout from './components/Layout';
 import Home from './pages/Home';
-const ProductDetail = lazy(() => import('./pages/ProductDetail'));
-const AllProducts = lazy(() => import('./pages/AllProducts'));
+const Gallery = lazy(() => import('./pages/Gallery'));
 const AboutUs = lazy(() => import('./pages/AboutUs'));
 const ContactUs = lazy(() => import('./pages/ContactUs'));
 const GeneralEnquiry = lazy(() => import('./pages/GeneralEnquiry'));
@@ -57,8 +56,9 @@ function AppRoutes() {
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Layout />}>
           <Route index element={<PageTransition><Home /></PageTransition>} />
-          <Route path="products" element={<PageTransition><AllProducts /></PageTransition>} />
-          <Route path="product/:id" element={<PageTransition><ProductDetail /></PageTransition>} />
+          <Route path="gallery" element={<PageTransition><Gallery /></PageTransition>} />
+          <Route path="products" element={<Navigate to="/gallery" replace />} />
+          <Route path="product/:id" element={<Navigate to="/gallery" replace />} />
           <Route path="about-us" element={<PageTransition><AboutUs /></PageTransition>} />
           <Route path="contact-us" element={<PageTransition><ContactUs /></PageTransition>} />
           <Route path="general-enquiry" element={<PageTransition><GeneralEnquiry /></PageTransition>} />
@@ -88,11 +88,7 @@ function AppRoutes() {
 
 function App() {
   const [showSplash, setShowSplash] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setShowSplash(false), 2200);
-    return () => clearTimeout(timer);
-  }, []);
+  const hideSplash = useCallback(() => setShowSplash(false), []);
 
   // 4K & Ultrawide Auto-Scaler
   // Only kicks in on massive monitors (>1920px) so the site doesn't look tiny.
@@ -123,7 +119,7 @@ function App() {
     >
       <BrowserRouter>
         <AnimatePresence>
-          {showSplash && <SplashScreen key="splash" />}
+          {showSplash && <SplashScreen key="splash" onDone={hideSplash} />}
         </AnimatePresence>
         <AppRoutes />
       </BrowserRouter>
